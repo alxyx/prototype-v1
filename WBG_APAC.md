@@ -1,6 +1,6 @@
 # 🌏 Wide Bandgap Semiconductor Updates - APAC Region (Page 1/12)
 
-_Last updated: 2026-11-27 07:46 UTC_
+_Last updated: 2026-11-28 20:20 UTC_
 
 [Next Page ⏩](WBG_APAC_page_2.md)
 
