@@ -1,24 +1,64 @@
 # 🌏 Wide Bandgap Semiconductor Updates - APAC Region (Page 1/12)
 
-_Last updated: 2026-11-29 23:17 UTC_
+_Last updated: 2026-12-01 07:20 UTC_
 
 [Next Page ⏩](WBG_APAC_page_2.md)
 
 ---
 
-## [Neuranics Advances £13.1M Magnetic Sensor Manufacturing Project in Glasgow](https://www.eetasia.com/neuranics-advances-13-1m-magnetic-sensor-manufacturing-project-in-glasgow/)
-**Published:** Fri, 27 Nov 2026 01:39:31 +0000
+## [Semiconductors in the Age of AI: What the Shifting Chip Landscape Means for Businesses in Asia-Pacific](https://www.eetasia.com/semiconductors-in-the-age-of-ai-what-the-shifting-chip-landscape-means-for-businesses-in-asia-pacific/)
+**Published:** Mon, 30 Nov 2026 23:52:56 +0000
 
-<p>A new ion beam etch facility will support magnetic sensor fabrication, semiconductor manufacturing capacity and more than 100 jobs.</p>
-<p>The post <a href="https://www.eetasia.com/neuranics-advances-13-1m-magnetic-sensor-manufacturing-project-in-glasgow/">Neuranics Advances £13.1M Magnetic Sensor Manufacturing Project in Glasgow</a> appeared first on <a href="https://www.eetasia.com">EE Times Asia</a>.</p>
+<p>Asia-Pacific's semiconductor leadership faces geopolitical, supply chain and sustainability pressures, making manufacturing efficiency increasingly critical.</p>
+<p>The post <a href="https://www.eetasia.com/semiconductors-in-the-age-of-ai-what-the-shifting-chip-landscape-means-for-businesses-in-asia-pacific/">Semiconductors in the Age of AI: What the Shifting Chip Landscape Means for Businesses in Asia-Pacific</a> appeared first on <a href="https://www.eetasia.com">EE Times Asia</a>.</p>
 
 ---
 
-## [Seoul Semiconductor Ramps Up Production of RGB LCD Backlight Technology](https://www.eetasia.com/seoul-semiconductor-ramps-up-production-of-rgb-lcd-backlight-technology/)
-**Published:** Thu, 26 Nov 2026 02:53:34 +0000
+## [BluGlass Expands GaN Laser Roadmap to Surface-Emitting Devices](https://www.eetasia.com/bluglass-expands-gan-laser-roadmap-to-surface-emitting-devices/)
+**Published:** Mon, 30 Nov 2026 02:50:42 +0000
 
-<p>WICOP Pixel uses package-free RGB chips to improve LCD color reproduction and brightness while targeting premium television applications.</p>
-<p>The post <a href="https://www.eetasia.com/seoul-semiconductor-ramps-up-production-of-rgb-lcd-backlight-technology/">Seoul Semiconductor Ramps Up Production of RGB LCD Backlight Technology</a> appeared first on <a href="https://www.eetasia.com">EE Times Asia</a>.</p>
+<p>New photonic-crystal laser platform targets compact optical systems, sensing, free-space communications and two-dimensional arrays.</p>
+<p>The post <a href="https://www.eetasia.com/bluglass-expands-gan-laser-roadmap-to-surface-emitting-devices/">BluGlass Expands GaN Laser Roadmap to Surface-Emitting Devices</a> appeared first on <a href="https://www.eetasia.com">EE Times Asia</a>.</p>
+
+---
+
+## [Philippines Targets Higher-Value Roles in Semiconductor Supply Chain](https://www.eetasia.com/philippines-targets-higher-value-roles-in-semiconductor-supply-chain/)
+**Published:** Mon, 30 Nov 2026 02:01:36 +0000
+
+<p>The Philippines aims to expand beyond manufacturing into advanced packaging, IC design, engineering and intelligent systems.</p>
+<p>The post <a href="https://www.eetasia.com/philippines-targets-higher-value-roles-in-semiconductor-supply-chain/">Philippines Targets Higher-Value Roles in Semiconductor Supply Chain</a> appeared first on <a href="https://www.eetasia.com">EE Times Asia</a>.</p>
+
+---
+
+## [Lam Research and A*STAR Partner to Advance Silicon Photonics Innovation in Singapore](https://www.semiconductor-digest.com/lam-research-and-astar-partner-to-advance-silicon-photonics-innovation-in-singapore/?utm_source=rss&utm_medium=rss&utm_campaign=lam-research-and-astar-partner-to-advance-silicon-photonics-innovation-in-singapore)
+**Published:** Mon, 30 Nov 2026 22:30:40 +0000
+
+<p>New R&#038;D collaboration and training center expansion underscore company’s longstanding investment in Singapore.</p>
+<p>The post <a href="https://www.semiconductor-digest.com/lam-research-and-astar-partner-to-advance-silicon-photonics-innovation-in-singapore/">Lam Research and A*STAR Partner to Advance Silicon Photonics Innovation in Singapore</a> appeared first on <a href="https://www.semiconductor-digest.com">Semiconductor Digest</a>.</p>
+
+---
+
+## [KLA Opens Expanded Semiconductor Equipment Manufacturing Facility in Singapore](https://www.semiconductor-digest.com/kla-opens-expanded-semiconductor-equipment-manufacturing-facility-in-singapore/?utm_source=rss&utm_medium=rss&utm_campaign=kla-opens-expanded-semiconductor-equipment-manufacturing-facility-in-singapore)
+**Published:** Mon, 30 Nov 2026 22:21:33 +0000
+
+<p>KLA Corporation celebrated the opening of Building 22B at its Ang Mo Kio site.</p>
+<p>The post <a href="https://www.semiconductor-digest.com/kla-opens-expanded-semiconductor-equipment-manufacturing-facility-in-singapore/">KLA Opens Expanded Semiconductor Equipment Manufacturing Facility in Singapore</a> appeared first on <a href="https://www.semiconductor-digest.com">Semiconductor Digest</a>.</p>
+
+---
+
+## [Microchip Technology Plans to Separate Data Center Business Into Standalone Company](https://www.semiconductor-digest.com/microchip-technology-plans-to-separate-data-center-business-into-standalone-company/?utm_source=rss&utm_medium=rss&utm_campaign=microchip-technology-plans-to-separate-data-center-business-into-standalone-company)
+**Published:** Mon, 30 Nov 2026 22:18:23 +0000
+
+<p>Microchip Technology Incorporated, a provider of smart, connected, and secure embedded control solutions, today announced its intention to separate its Data Center Solutions Business Unit (DCS) into a standalone business.</p>
+<p>The post <a href="https://www.semiconductor-digest.com/microchip-technology-plans-to-separate-data-center-business-into-standalone-company/">Microchip Technology Plans to Separate Data Center Business Into Standalone Company</a> appeared first on <a href="https://www.semiconductor-digest.com">Semiconductor Digest</a>.</p>
+
+---
+
+## [Siemens and Asahi Kasei Microdevices Reduce Semiconductor Test Pattern Count by 54%](https://www.semiconductor-digest.com/siemens-and-asahi-kasei-microdevices-reduce-semiconductor-test-pattern-count-by-54/?utm_source=rss&utm_medium=rss&utm_campaign=siemens-and-asahi-kasei-microdevices-reduce-semiconductor-test-pattern-count-by-54)
+**Published:** Mon, 30 Nov 2026 22:15:09 +0000
+
+<p>Siemens has announced today that Asahi Kasei Microdevices (AKM) has adopted its Tessent TestKompress software, part of Siemens’ electronic design automation (EDA) portfolio, to significantly reduce semiconductor test costs for advanced IC designs.</p>
+<p>The post <a href="https://www.semiconductor-digest.com/siemens-and-asahi-kasei-microdevices-reduce-semiconductor-test-pattern-count-by-54/">Siemens and Asahi Kasei Microdevices Reduce Semiconductor Test Pattern Count by 54%</a> appeared first on <a href="https://www.semiconductor-digest.com">Semiconductor Digest</a>.</p>
 
 ---
 
@@ -43,46 +83,6 @@ _Last updated: 2026-11-29 23:17 UTC_
 
 <p>The new sensor addresses a clear market need: extended range capability without compromising battery life, and smaller product size for better design flexibility.</p>
 <p>The post <a href="https://www.semiconductor-digest.com/stmicroelectronics-introduces-miniature-time-of-flight-sensor-with-8-meter-range/">STMicroelectronics Introduces Miniature Time-of-Flight Sensor With 8-Meter Range</a> appeared first on <a href="https://www.semiconductor-digest.com">Semiconductor Digest</a>.</p>
-
----
-
-## [Seoul Semiconductor Enables Beyond-OLED Picture Quality with LCD](https://www.semiconductor-digest.com/seoul-semiconductor-enables-beyond-oled-picture-quality-with-lcd/?utm_source=rss&utm_medium=rss&utm_campaign=seoul-semiconductor-enables-beyond-oled-picture-quality-with-lcd)
-**Published:** Wed, 25 Nov 2026 20:27:00 +0000
-
-<p>Seoul Semiconductor Co., Ltd., a global opto-semiconductor company, today announced that its 'WICOP Pixel'—the world's first package-free technology, developed by its subsidiary Seoul Viosys —arranges RGB chips at an ultra-fine pitch of several tens of micrometers (µm) to render tens of thousands of colors.</p>
-<p>The post <a href="https://www.semiconductor-digest.com/seoul-semiconductor-enables-beyond-oled-picture-quality-with-lcd/">Seoul Semiconductor Enables Beyond-OLED Picture Quality with LCD</a> appeared first on <a href="https://www.semiconductor-digest.com">Semiconductor Digest</a>.</p>
-
----
-
-## [Shining a Light on Electron Behavior in Stacked Semiconductors](https://www.semiconductor-digest.com/shining-a-light-on-electron-behavior-in-stacked-semiconductors/?utm_source=rss&utm_medium=rss&utm_campaign=shining-a-light-on-electron-behavior-in-stacked-semiconductors)
-**Published:** Tue, 24 Nov 2026 19:02:45 +0000
-
-<p>Stacking semiconductors — the chips that power phones, computers and so much more — enables quicker signal movement with less energy, but how does the process actually work?</p>
-<p>The post <a href="https://www.semiconductor-digest.com/shining-a-light-on-electron-behavior-in-stacked-semiconductors/">Shining a Light on Electron Behavior in Stacked Semiconductors</a> appeared first on <a href="https://www.semiconductor-digest.com">Semiconductor Digest</a>.</p>
-
----
-
-## [Festo and NOCTI Announce New Cleanroom Certification for Semiconductor Manufacturing Training](https://www.semiconductor-digest.com/festo-and-nocti-announce-new-cleanroom-certification-for-semiconductor-manufacturing-training/?utm_source=rss&utm_medium=rss&utm_campaign=festo-and-nocti-announce-new-cleanroom-certification-for-semiconductor-manufacturing-training)
-**Published:** Tue, 24 Nov 2026 18:56:46 +0000
-
-<p>Festo Didactic, a global leader in technical education and industrial training, and NOCTI, a leading third-party provider of industry credentials for career and technical education programs across the U.S., have announced the development of a specialized Cleanroom Certification for semiconductor manufacturing training. </p>
-<p>The post <a href="https://www.semiconductor-digest.com/festo-and-nocti-announce-new-cleanroom-certification-for-semiconductor-manufacturing-training/">Festo and NOCTI Announce New Cleanroom Certification for Semiconductor Manufacturing Training</a> appeared first on <a href="https://www.semiconductor-digest.com">Semiconductor Digest</a>.</p>
-
----
-
-## [Large XY Stage with 360x360mm Aperture Brings Nanometer Precision to Semiconductor Metrology and Wafer Inspection](https://www.semiconductor-digest.com/large-xy-stage-with-360x360mm-aperture-brings-nanometer-precision-to-semiconductor-metrology-and-wafer-inspection/?utm_source=rss&utm_medium=rss&utm_campaign=large-xy-stage-with-360x360mm-aperture-brings-nanometer-precision-to-semiconductor-metrology-and-wafer-inspection)
-**Published:** Tue, 24 Nov 2026 18:51:51 +0000
-
-<p>Smaller features, tighter tolerances and higher throughput are raising the bar for the motion systems inside wafer inspection and metrology tools.</p>
-<p>The post <a href="https://www.semiconductor-digest.com/large-xy-stage-with-360x360mm-aperture-brings-nanometer-precision-to-semiconductor-metrology-and-wafer-inspection/">Large XY Stage with 360x360mm Aperture Brings Nanometer Precision to Semiconductor Metrology and Wafer Inspection</a> appeared first on <a href="https://www.semiconductor-digest.com">Semiconductor Digest</a>.</p>
-
----
-
-## [AIXTRON and Nokia Expand Collaboration to Scale InP Photonics for AI Infrastructure](https://www.semiconductor-digest.com/aixtron-and-nokia-expand-collaboration-to-scale-inp-photonics-for-ai-infrastructure/?utm_source=rss&utm_medium=rss&utm_campaign=aixtron-and-nokia-expand-collaboration-to-scale-inp-photonics-for-ai-infrastructure)
-**Published:** Tue, 24 Nov 2026 18:47:33 +0000
-
-<p>AIXTRON SE today announced that Nokia has placed several repeat orders for AIXTRON’s G10-AsP systems, with deliveries scheduled throughout 2027.</p>
-<p>The post <a href="https://www.semiconductor-digest.com/aixtron-and-nokia-expand-collaboration-to-scale-inp-photonics-for-ai-infrastructure/">AIXTRON and Nokia Expand Collaboration to Scale InP Photonics for AI Infrastructure</a> appeared first on <a href="https://www.semiconductor-digest.com">Semiconductor Digest</a>.</p>
 
 ---
 
