@@ -1,88 +1,88 @@
 # 🌏 Wide Bandgap Semiconductor Updates - APAC Region (Page 1/12)
 
-_Last updated: 2026-12-01 07:20 UTC_
+_Last updated: 2026-12-04 06:32 UTC_
 
 [Next Page ⏩](WBG_APAC_page_2.md)
 
 ---
 
-## [Semiconductors in the Age of AI: What the Shifting Chip Landscape Means for Businesses in Asia-Pacific](https://www.eetasia.com/semiconductors-in-the-age-of-ai-what-the-shifting-chip-landscape-means-for-businesses-in-asia-pacific/)
-**Published:** Mon, 30 Nov 2026 23:52:56 +0000
+## [Taiwan’s LOT Alliance Extends Patent Protection Through Global Network](https://www.eetasia.com/taiwans-lot-alliance-extends-patent-protection-through-global-network/)
+**Published:** Fri, 04 Dec 2026 01:56:49 +0000
 
-<p>Asia-Pacific's semiconductor leadership faces geopolitical, supply chain and sustainability pressures, making manufacturing efficiency increasingly critical.</p>
-<p>The post <a href="https://www.eetasia.com/semiconductors-in-the-age-of-ai-what-the-shifting-chip-landscape-means-for-businesses-in-asia-pacific/">Semiconductors in the Age of AI: What the Shifting Chip Landscape Means for Businesses in Asia-Pacific</a> appeared first on <a href="https://www.eetasia.com">EE Times Asia</a>.</p>
-
----
-
-## [BluGlass Expands GaN Laser Roadmap to Surface-Emitting Devices](https://www.eetasia.com/bluglass-expands-gan-laser-roadmap-to-surface-emitting-devices/)
-**Published:** Mon, 30 Nov 2026 02:50:42 +0000
-
-<p>New photonic-crystal laser platform targets compact optical systems, sensing, free-space communications and two-dimensional arrays.</p>
-<p>The post <a href="https://www.eetasia.com/bluglass-expands-gan-laser-roadmap-to-surface-emitting-devices/">BluGlass Expands GaN Laser Roadmap to Surface-Emitting Devices</a> appeared first on <a href="https://www.eetasia.com">EE Times Asia</a>.</p>
+<p>Partnership with LOT Network gives Taiwanese semiconductor and electronics companies broader protection against patent litigation by non-practicing entities.</p>
+<p>The post <a href="https://www.eetasia.com/taiwans-lot-alliance-extends-patent-protection-through-global-network/">Taiwan&#8217;s LOT Alliance Extends Patent Protection Through Global Network</a> appeared first on <a href="https://www.eetasia.com">EE Times Asia</a>.</p>
 
 ---
 
-## [Philippines Targets Higher-Value Roles in Semiconductor Supply Chain](https://www.eetasia.com/philippines-targets-higher-value-roles-in-semiconductor-supply-chain/)
-**Published:** Mon, 30 Nov 2026 02:01:36 +0000
+## [SEMI: Global Semiconductor Equipment Billings Up 45% YoY 3Q 2026](https://www.eetasia.com/semi-global-semiconductor-equipment-billings-up-45-yoy-3q-2026/)
+**Published:** Fri, 04 Dec 2026 01:53:59 +0000
 
-<p>The Philippines aims to expand beyond manufacturing into advanced packaging, IC design, engineering and intelligent systems.</p>
-<p>The post <a href="https://www.eetasia.com/philippines-targets-higher-value-roles-in-semiconductor-supply-chain/">Philippines Targets Higher-Value Roles in Semiconductor Supply Chain</a> appeared first on <a href="https://www.eetasia.com">EE Times Asia</a>.</p>
-
----
-
-## [Lam Research and A*STAR Partner to Advance Silicon Photonics Innovation in Singapore](https://www.semiconductor-digest.com/lam-research-and-astar-partner-to-advance-silicon-photonics-innovation-in-singapore/?utm_source=rss&utm_medium=rss&utm_campaign=lam-research-and-astar-partner-to-advance-silicon-photonics-innovation-in-singapore)
-**Published:** Mon, 30 Nov 2026 22:30:40 +0000
-
-<p>New R&#038;D collaboration and training center expansion underscore company’s longstanding investment in Singapore.</p>
-<p>The post <a href="https://www.semiconductor-digest.com/lam-research-and-astar-partner-to-advance-silicon-photonics-innovation-in-singapore/">Lam Research and A*STAR Partner to Advance Silicon Photonics Innovation in Singapore</a> appeared first on <a href="https://www.semiconductor-digest.com">Semiconductor Digest</a>.</p>
+<p>Global semiconductor equipment billings increased by 45% year-over-year to $48.84 billion in the third quarter of 2026.</p>
+<p>The post <a href="https://www.eetasia.com/semi-global-semiconductor-equipment-billings-up-45-yoy-3q-2026/">SEMI: Global Semiconductor Equipment Billings Up 45% YoY 3Q 2026</a> appeared first on <a href="https://www.eetasia.com">EE Times Asia</a>.</p>
 
 ---
 
-## [KLA Opens Expanded Semiconductor Equipment Manufacturing Facility in Singapore](https://www.semiconductor-digest.com/kla-opens-expanded-semiconductor-equipment-manufacturing-facility-in-singapore/?utm_source=rss&utm_medium=rss&utm_campaign=kla-opens-expanded-semiconductor-equipment-manufacturing-facility-in-singapore)
-**Published:** Mon, 30 Nov 2026 22:21:33 +0000
+## [Trymax Strengthens Presence in Japan with Kanematsu PWS Partnership](https://www.eetasia.com/trymax-strengthens-presence-in-japan-with-kanematsu-pws-partnership/)
+**Published:** Wed, 02 Dec 2026 21:13:54 +0000
 
-<p>KLA Corporation celebrated the opening of Building 22B at its Ang Mo Kio site.</p>
-<p>The post <a href="https://www.semiconductor-digest.com/kla-opens-expanded-semiconductor-equipment-manufacturing-facility-in-singapore/">KLA Opens Expanded Semiconductor Equipment Manufacturing Facility in Singapore</a> appeared first on <a href="https://www.semiconductor-digest.com">Semiconductor Digest</a>.</p>
-
----
-
-## [Microchip Technology Plans to Separate Data Center Business Into Standalone Company](https://www.semiconductor-digest.com/microchip-technology-plans-to-separate-data-center-business-into-standalone-company/?utm_source=rss&utm_medium=rss&utm_campaign=microchip-technology-plans-to-separate-data-center-business-into-standalone-company)
-**Published:** Mon, 30 Nov 2026 22:18:23 +0000
-
-<p>Microchip Technology Incorporated, a provider of smart, connected, and secure embedded control solutions, today announced its intention to separate its Data Center Solutions Business Unit (DCS) into a standalone business.</p>
-<p>The post <a href="https://www.semiconductor-digest.com/microchip-technology-plans-to-separate-data-center-business-into-standalone-company/">Microchip Technology Plans to Separate Data Center Business Into Standalone Company</a> appeared first on <a href="https://www.semiconductor-digest.com">Semiconductor Digest</a>.</p>
+<p>The agreement gives Japanese semiconductor manufacturers local access to Trymax’s plasma processing and UV curing equipment.</p>
+<p>The post <a href="https://www.eetasia.com/trymax-strengthens-presence-in-japan-with-kanematsu-pws-partnership/">Trymax Strengthens Presence in Japan with Kanematsu PWS Partnership</a> appeared first on <a href="https://www.eetasia.com">EE Times Asia</a>.</p>
 
 ---
 
-## [Siemens and Asahi Kasei Microdevices Reduce Semiconductor Test Pattern Count by 54%](https://www.semiconductor-digest.com/siemens-and-asahi-kasei-microdevices-reduce-semiconductor-test-pattern-count-by-54/?utm_source=rss&utm_medium=rss&utm_campaign=siemens-and-asahi-kasei-microdevices-reduce-semiconductor-test-pattern-count-by-54)
-**Published:** Mon, 30 Nov 2026 22:15:09 +0000
+## [GlobalFoundries Unveils Two New Chip Platforms to Power the Next Generation of AI](https://www.semiconductor-digest.com/globalfoundries-unveils-two-new-chip-platforms-to-power-the-next-generation-of-ai/?utm_source=rss&utm_medium=rss&utm_campaign=globalfoundries-unveils-two-new-chip-platforms-to-power-the-next-generation-of-ai)
+**Published:** Thu, 03 Dec 2026 23:19:33 +0000
 
-<p>Siemens has announced today that Asahi Kasei Microdevices (AKM) has adopted its Tessent TestKompress software, part of Siemens’ electronic design automation (EDA) portfolio, to significantly reduce semiconductor test costs for advanced IC designs.</p>
-<p>The post <a href="https://www.semiconductor-digest.com/siemens-and-asahi-kasei-microdevices-reduce-semiconductor-test-pattern-count-by-54/">Siemens and Asahi Kasei Microdevices Reduce Semiconductor Test Pattern Count by 54%</a> appeared first on <a href="https://www.semiconductor-digest.com">Semiconductor Digest</a>.</p>
-
----
-
-## [SIA Applauds Introduction of Bipartisan Legislation to Extend Semiconductor Investment Credit](https://www.semiconductor-digest.com/sia-applauds-introduction-of-bipartisan-legislation-to-extend-semiconductor-investment-credit/?utm_source=rss&utm_medium=rss&utm_campaign=sia-applauds-introduction-of-bipartisan-legislation-to-extend-semiconductor-investment-credit)
-**Published:** Wed, 25 Nov 2026 20:42:57 +0000
-
-<p>The credit is currently set to expire at the end of 2026.</p>
-<p>The post <a href="https://www.semiconductor-digest.com/sia-applauds-introduction-of-bipartisan-legislation-to-extend-semiconductor-investment-credit/">SIA Applauds Introduction of Bipartisan Legislation to Extend Semiconductor Investment Credit</a> appeared first on <a href="https://www.semiconductor-digest.com">Semiconductor Digest</a>.</p>
+<p>As part of GF’s comprehensive BCD portfolio, both platforms advance GF’s power management solutions across the full AI data center power chain with best-in-class performance.</p>
+<p>The post <a href="https://www.semiconductor-digest.com/globalfoundries-unveils-two-new-chip-platforms-to-power-the-next-generation-of-ai/">GlobalFoundries Unveils Two New Chip Platforms to Power the Next Generation of AI</a> appeared first on <a href="https://www.semiconductor-digest.com">Semiconductor Digest</a>.</p>
 
 ---
 
-## [Indium Corporation to Showcase Advanced Packaging Materials at EPTC 2026](https://www.semiconductor-digest.com/indium-corporation-to-showcase-advanced-packaging-materials-at-eptc-2026/?utm_source=rss&utm_medium=rss&utm_campaign=indium-corporation-to-showcase-advanced-packaging-materials-at-eptc-2026)
-**Published:** Wed, 25 Nov 2026 20:40:33 +0000
+## [Micross Launches U.S.-Based 300mm Wafer Bumping Capability](https://www.semiconductor-digest.com/micross-launches-u-s-based-300mm-wafer-bumping-capability/?utm_source=rss&utm_medium=rss&utm_campaign=micross-launches-u-s-based-300mm-wafer-bumping-capability)
+**Published:** Thu, 03 Dec 2026 23:15:45 +0000
 
-<p>As a provider of high-reliability materials for power electronics, Indium Corporation will showcase its AI-enabling portfolio of solutions at the Electronics Packaging Technology Conference (EPTC), December 1-4, in Singapore.</p>
-<p>The post <a href="https://www.semiconductor-digest.com/indium-corporation-to-showcase-advanced-packaging-materials-at-eptc-2026/">Indium Corporation to Showcase Advanced Packaging Materials at EPTC 2026</a> appeared first on <a href="https://www.semiconductor-digest.com">Semiconductor Digest</a>.</p>
+<p>Micross Components, a global provider of Hi-Rel microelectronic products and services for aerospace, defense, space, medical, and industrial applications, today announced a major capability upgrade at its Durham facility, where the company is now providing 300mm wafer bumping for advanced packaging applications.</p>
+<p>The post <a href="https://www.semiconductor-digest.com/micross-launches-u-s-based-300mm-wafer-bumping-capability/">Micross Launches U.S.-Based 300mm Wafer Bumping Capability</a> appeared first on <a href="https://www.semiconductor-digest.com">Semiconductor Digest</a>.</p>
 
 ---
 
-## [STMicroelectronics Introduces Miniature Time-of-Flight Sensor With 8-Meter Range](https://www.semiconductor-digest.com/stmicroelectronics-introduces-miniature-time-of-flight-sensor-with-8-meter-range/?utm_source=rss&utm_medium=rss&utm_campaign=stmicroelectronics-introduces-miniature-time-of-flight-sensor-with-8-meter-range)
-**Published:** Wed, 25 Nov 2026 20:36:39 +0000
+## [Hitachi High-Tech and Fractilia Aim to Automate EUV Pattern Metrology](https://www.semiconductor-digest.com/hitachi-high-tech-and-fractilia-aim-to-automate-euv-pattern-metrology/?utm_source=rss&utm_medium=rss&utm_campaign=hitachi-high-tech-and-fractilia-aim-to-automate-euv-pattern-metrology)
+**Published:** Thu, 03 Dec 2026 23:07:24 +0000
 
-<p>The new sensor addresses a clear market need: extended range capability without compromising battery life, and smaller product size for better design flexibility.</p>
-<p>The post <a href="https://www.semiconductor-digest.com/stmicroelectronics-introduces-miniature-time-of-flight-sensor-with-8-meter-range/">STMicroelectronics Introduces Miniature Time-of-Flight Sensor With 8-Meter Range</a> appeared first on <a href="https://www.semiconductor-digest.com">Semiconductor Digest</a>.</p>
+<p>The joint work involves integrating equipment platforms and software in service of evolving measurement systems that contribute to process controls and yield improvements in high-volume manufacturing by leading semiconductor device manufacturers, and developing it as a technology to support the HMAX Industry for Semiconductors.</p>
+<p>The post <a href="https://www.semiconductor-digest.com/hitachi-high-tech-and-fractilia-aim-to-automate-euv-pattern-metrology/">Hitachi High-Tech and Fractilia Aim to Automate EUV Pattern Metrology</a> appeared first on <a href="https://www.semiconductor-digest.com">Semiconductor Digest</a>.</p>
+
+---
+
+## [STMicroelectronics Agrees to Buy Photonics Specialist PICadvanced](https://www.semiconductor-digest.com/stmicroelectronics-agrees-to-buy-photonics-specialist-picadvanced/?utm_source=rss&utm_medium=rss&utm_campaign=stmicroelectronics-agrees-to-buy-photonics-specialist-picadvanced)
+**Published:** Thu, 03 Dec 2026 22:42:42 +0000
+
+<p>The completion of the transaction remains subject to customary closing conditions, and it is expected to occur by end 2026.</p>
+<p>The post <a href="https://www.semiconductor-digest.com/stmicroelectronics-agrees-to-buy-photonics-specialist-picadvanced/">STMicroelectronics Agrees to Buy Photonics Specialist PICadvanced</a> appeared first on <a href="https://www.semiconductor-digest.com">Semiconductor Digest</a>.</p>
+
+---
+
+## [DNP Plans ¥43 Billion Glass-Core Substrate Line in Japan](https://www.semiconductor-digest.com/dnp-plans-%c2%a543-billion-glass-core-substrate-line-in-japan/?utm_source=rss&utm_medium=rss&utm_campaign=dnp-plans-%25c2%25a543-billion-glass-core-substrate-line-in-japan)
+**Published:** Thu, 03 Dec 2026 22:37:43 +0000
+
+<p>Dai Nippon Printing Co., Ltd. (DNP) will establish a new production line at its Kuki Factory in Saitama Prefecture, Japan for the mass production of Through Glass Via (TGV) glass core substrates.</p>
+<p>The post <a href="https://www.semiconductor-digest.com/dnp-plans-%c2%a543-billion-glass-core-substrate-line-in-japan/">DNP Plans ¥43 Billion Glass-Core Substrate Line in Japan</a> appeared first on <a href="https://www.semiconductor-digest.com">Semiconductor Digest</a>.</p>
+
+---
+
+## [Qnity to Acquire Meridian Electronics Business for $840 Million](https://www.semiconductor-digest.com/qnity-to-acquire-meridian-electronics-business-for-840-million/?utm_source=rss&utm_medium=rss&utm_campaign=qnity-to-acquire-meridian-electronics-business-for-840-million)
+**Published:** Wed, 02 Dec 2026 22:29:27 +0000
+
+<p>Qnity Electronics, Inc., a technology solutions provider across the semiconductor value chain, today announced it has entered into a definitive agreement to acquire the electronics business of Meridian Adhesives Group, a global adhesives manufacturer.</p>
+<p>The post <a href="https://www.semiconductor-digest.com/qnity-to-acquire-meridian-electronics-business-for-840-million/">Qnity to Acquire Meridian Electronics Business for $840 Million</a> appeared first on <a href="https://www.semiconductor-digest.com">Semiconductor Digest</a>.</p>
+
+---
+
+## [Axcelis Highlights Advanced SiC and High-Energy Ion Implantation Technologies](https://www.semiconductor-digest.com/axcelis-highlights-advanced-sic-and-high-energy-ion-implantation-technologies/?utm_source=rss&utm_medium=rss&utm_campaign=axcelis-highlights-advanced-sic-and-high-energy-ion-implantation-technologies)
+**Published:** Wed, 02 Dec 2026 22:27:56 +0000
+
+<p>Axcelis Technologies, Inc., a supplier of enabling ion implantation solutions for the semiconductor industry, announced today its participation in SEMICON Japan 2026, taking place December 9–11 at Tokyo Big Sight in Tokyo, Japan.</p>
+<p>The post <a href="https://www.semiconductor-digest.com/axcelis-highlights-advanced-sic-and-high-energy-ion-implantation-technologies/">Axcelis Highlights Advanced SiC and High-Energy Ion Implantation Technologies</a> appeared first on <a href="https://www.semiconductor-digest.com">Semiconductor Digest</a>.</p>
 
 ---
 
