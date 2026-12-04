@@ -1,6 +1,6 @@
-# 🌏 Wide Bandgap Semiconductor Updates - APAC Region (Page 1/12)
+# 🌏 Wide Bandgap Semiconductor Updates - APAC Region (Page 1/11)
 
-_Last updated: 2026-12-04 15:32 UTC_
+_Last updated: 2026-12-04 23:07 UTC_
 
 [Next Page ⏩](WBG_APAC_page_2.md)
 
@@ -30,6 +30,38 @@ _Last updated: 2026-12-04 15:32 UTC_
 
 ---
 
+## [ASP Isotopes Completes First Commercial-Sized Batch of Enriched Silicon-28](https://www.semiconductor-digest.com/asp-isotopes-completes-first-commercial-sized-batch-of-enriched-silicon-28/?utm_source=rss&utm_medium=rss&utm_campaign=asp-isotopes-completes-first-commercial-sized-batch-of-enriched-silicon-28)
+**Published:** Fri, 04 Dec 2026 19:28:39 +0000
+
+<p>ASP Isotopes Inc., an advanced materials company focused on developing technologies and processes for the production of critical materials used in multiple industries, today announced that the Company has completed the production of its first commercial-sized batch of enriched Silicon-28 (Si-28) and expects to ship this material to a laboratory in the United States during the next 48 hours.</p>
+<p>The post <a href="https://www.semiconductor-digest.com/asp-isotopes-completes-first-commercial-sized-batch-of-enriched-silicon-28/">ASP Isotopes Completes First Commercial-Sized Batch of Enriched Silicon-28</a> appeared first on <a href="https://www.semiconductor-digest.com">Semiconductor Digest</a>.</p>
+
+---
+
+## [Chip Industry Leaders Urge Congress to Extend Successful Semiconductor Investment Credit](https://www.semiconductor-digest.com/chip-industry-leaders-urge-congress-to-extend-successful-semiconductor-investment-credit/?utm_source=rss&utm_medium=rss&utm_campaign=chip-industry-leaders-urge-congress-to-extend-successful-semiconductor-investment-credit)
+**Published:** Fri, 04 Dec 2026 19:06:33 +0000
+
+<p>Letter from SIA’s Board of Directors, comprised of the leading U.S.-headquartered semiconductor company CEOs and senior executives, calls for immediate extension of the Advanced Manufacturing Investment Credit.</p>
+<p>The post <a href="https://www.semiconductor-digest.com/chip-industry-leaders-urge-congress-to-extend-successful-semiconductor-investment-credit/">Chip Industry Leaders Urge Congress to Extend Successful Semiconductor Investment Credit</a> appeared first on <a href="https://www.semiconductor-digest.com">Semiconductor Digest</a>.</p>
+
+---
+
+## [Global Semiconductor Equipment Billings Increased 45% Year-Over-Year in Q3 2026, SEMI Reports](https://www.semiconductor-digest.com/global-semiconductor-equipment-billings-increased-45-year-over-year-in-q3-2026-semi-reports/?utm_source=rss&utm_medium=rss&utm_campaign=global-semiconductor-equipment-billings-increased-45-year-over-year-in-q3-2026-semi-reports)
+**Published:** Fri, 04 Dec 2026 19:04:45 +0000
+
+<p>Third quarter 2026 billings registered a 21% quarter-over-quarter growth.</p>
+<p>The post <a href="https://www.semiconductor-digest.com/global-semiconductor-equipment-billings-increased-45-year-over-year-in-q3-2026-semi-reports/">Global Semiconductor Equipment Billings Increased 45% Year-Over-Year in Q3 2026, SEMI Reports</a> appeared first on <a href="https://www.semiconductor-digest.com">Semiconductor Digest</a>.</p>
+
+---
+
+## [Taiyo and imec Demonstrate 500nm Redistribution Layers on 300mm Wafers](https://www.semiconductor-digest.com/taiyo-and-imec-demonstrate-500nm-redistribution-layers-on-300mm-wafers/?utm_source=rss&utm_medium=rss&utm_campaign=taiyo-and-imec-demonstrate-500nm-redistribution-layers-on-300mm-wafers)
+**Published:** Fri, 04 Dec 2026 18:58:10 +0000
+
+<p>Taiyo Holdings Co., Ltd. presented a paper on Friday, December 4, 2026, at the IEEE 28th Electronics Packaging Technology Conference (EPTC 2026), an international conference on electronics packaging technology held in Singapore, concerning the “FPIM Series”, a nextgeneration semiconductor packaging material.</p>
+<p>The post <a href="https://www.semiconductor-digest.com/taiyo-and-imec-demonstrate-500nm-redistribution-layers-on-300mm-wafers/">Taiyo and imec Demonstrate 500nm Redistribution Layers on 300mm Wafers</a> appeared first on <a href="https://www.semiconductor-digest.com">Semiconductor Digest</a>.</p>
+
+---
+
 ## [GlobalFoundries Unveils Two New Chip Platforms to Power the Next Generation of AI](https://www.semiconductor-digest.com/globalfoundries-unveils-two-new-chip-platforms-to-power-the-next-generation-of-ai/?utm_source=rss&utm_medium=rss&utm_campaign=globalfoundries-unveils-two-new-chip-platforms-to-power-the-next-generation-of-ai)
 **Published:** Thu, 03 Dec 2026 23:19:33 +0000
 
@@ -51,38 +83,6 @@ _Last updated: 2026-12-04 15:32 UTC_
 
 <p>The joint work involves integrating equipment platforms and software in service of evolving measurement systems that contribute to process controls and yield improvements in high-volume manufacturing by leading semiconductor device manufacturers, and developing it as a technology to support the HMAX Industry for Semiconductors.</p>
 <p>The post <a href="https://www.semiconductor-digest.com/hitachi-high-tech-and-fractilia-aim-to-automate-euv-pattern-metrology/">Hitachi High-Tech and Fractilia Aim to Automate EUV Pattern Metrology</a> appeared first on <a href="https://www.semiconductor-digest.com">Semiconductor Digest</a>.</p>
-
----
-
-## [STMicroelectronics Agrees to Buy Photonics Specialist PICadvanced](https://www.semiconductor-digest.com/stmicroelectronics-agrees-to-buy-photonics-specialist-picadvanced/?utm_source=rss&utm_medium=rss&utm_campaign=stmicroelectronics-agrees-to-buy-photonics-specialist-picadvanced)
-**Published:** Thu, 03 Dec 2026 22:42:42 +0000
-
-<p>The completion of the transaction remains subject to customary closing conditions, and it is expected to occur by end 2026.</p>
-<p>The post <a href="https://www.semiconductor-digest.com/stmicroelectronics-agrees-to-buy-photonics-specialist-picadvanced/">STMicroelectronics Agrees to Buy Photonics Specialist PICadvanced</a> appeared first on <a href="https://www.semiconductor-digest.com">Semiconductor Digest</a>.</p>
-
----
-
-## [DNP Plans ¥43 Billion Glass-Core Substrate Line in Japan](https://www.semiconductor-digest.com/dnp-plans-%c2%a543-billion-glass-core-substrate-line-in-japan/?utm_source=rss&utm_medium=rss&utm_campaign=dnp-plans-%25c2%25a543-billion-glass-core-substrate-line-in-japan)
-**Published:** Thu, 03 Dec 2026 22:37:43 +0000
-
-<p>Dai Nippon Printing Co., Ltd. (DNP) will establish a new production line at its Kuki Factory in Saitama Prefecture, Japan for the mass production of Through Glass Via (TGV) glass core substrates.</p>
-<p>The post <a href="https://www.semiconductor-digest.com/dnp-plans-%c2%a543-billion-glass-core-substrate-line-in-japan/">DNP Plans ¥43 Billion Glass-Core Substrate Line in Japan</a> appeared first on <a href="https://www.semiconductor-digest.com">Semiconductor Digest</a>.</p>
-
----
-
-## [Qnity to Acquire Meridian Electronics Business for $840 Million](https://www.semiconductor-digest.com/qnity-to-acquire-meridian-electronics-business-for-840-million/?utm_source=rss&utm_medium=rss&utm_campaign=qnity-to-acquire-meridian-electronics-business-for-840-million)
-**Published:** Wed, 02 Dec 2026 22:29:27 +0000
-
-<p>Qnity Electronics, Inc., a technology solutions provider across the semiconductor value chain, today announced it has entered into a definitive agreement to acquire the electronics business of Meridian Adhesives Group, a global adhesives manufacturer.</p>
-<p>The post <a href="https://www.semiconductor-digest.com/qnity-to-acquire-meridian-electronics-business-for-840-million/">Qnity to Acquire Meridian Electronics Business for $840 Million</a> appeared first on <a href="https://www.semiconductor-digest.com">Semiconductor Digest</a>.</p>
-
----
-
-## [Axcelis Highlights Advanced SiC and High-Energy Ion Implantation Technologies](https://www.semiconductor-digest.com/axcelis-highlights-advanced-sic-and-high-energy-ion-implantation-technologies/?utm_source=rss&utm_medium=rss&utm_campaign=axcelis-highlights-advanced-sic-and-high-energy-ion-implantation-technologies)
-**Published:** Wed, 02 Dec 2026 22:27:56 +0000
-
-<p>Axcelis Technologies, Inc., a supplier of enabling ion implantation solutions for the semiconductor industry, announced today its participation in SEMICON Japan 2026, taking place December 9–11 at Tokyo Big Sight in Tokyo, Japan.</p>
-<p>The post <a href="https://www.semiconductor-digest.com/axcelis-highlights-advanced-sic-and-high-energy-ion-implantation-technologies/">Axcelis Highlights Advanced SiC and High-Energy Ion Implantation Technologies</a> appeared first on <a href="https://www.semiconductor-digest.com">Semiconductor Digest</a>.</p>
 
 ---
 
