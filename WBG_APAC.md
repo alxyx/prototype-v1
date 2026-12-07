@@ -1,8 +1,16 @@
 # 🌏 Wide Bandgap Semiconductor Updates - APAC Region (Page 1/12)
 
-_Last updated: 2026-12-06 04:31 UTC_
+_Last updated: 2026-12-07 03:47 UTC_
 
 [Next Page ⏩](WBG_APAC_page_2.md)
+
+---
+
+## [Bridging the Digital and Physical: How Avnet is Supporting the Era of Physical AI](https://www.eetasia.com/bridging-the-digital-and-physical-how-avnet-is-supporting-the-era-of-physical-ai/)
+**Published:** Sun, 06 Dec 2026 23:00:53 +0000
+
+<p>Avnet supports Physical AI development by connecting components, engineering expertise and supply-chain capabilities to accelerate real-world deployment.</p>
+<p>The post <a href="https://www.eetasia.com/bridging-the-digital-and-physical-how-avnet-is-supporting-the-era-of-physical-ai/">Bridging the Digital and Physical: How Avnet is Supporting the Era of Physical AI</a> appeared first on <a href="https://www.eetasia.com">EE Times Asia</a>.</p>
 
 ---
 
@@ -19,14 +27,6 @@ _Last updated: 2026-12-06 04:31 UTC_
 
 <p>Global semiconductor equipment billings increased by 45% year-over-year to $48.84 billion in the third quarter of 2026.</p>
 <p>The post <a href="https://www.eetasia.com/semi-global-semiconductor-equipment-billings-up-45-yoy-3q-2026/">SEMI: Global Semiconductor Equipment Billings Up 45% YoY 3Q 2026</a> appeared first on <a href="https://www.eetasia.com">EE Times Asia</a>.</p>
-
----
-
-## [Trymax Strengthens Presence in Japan with Kanematsu PWS Partnership](https://www.eetasia.com/trymax-strengthens-presence-in-japan-with-kanematsu-pws-partnership/)
-**Published:** Wed, 02 Dec 2026 21:13:54 +0000
-
-<p>The agreement gives Japanese semiconductor manufacturers local access to Trymax’s plasma processing and UV curing equipment.</p>
-<p>The post <a href="https://www.eetasia.com/trymax-strengthens-presence-in-japan-with-kanematsu-pws-partnership/">Trymax Strengthens Presence in Japan with Kanematsu PWS Partnership</a> appeared first on <a href="https://www.eetasia.com">EE Times Asia</a>.</p>
 
 ---
 
