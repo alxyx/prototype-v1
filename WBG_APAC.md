@@ -1,8 +1,16 @@
 # 🌏 Wide Bandgap Semiconductor Updates - APAC Region (Page 1/12)
 
-_Last updated: 2026-12-07 13:51 UTC_
+_Last updated: 2026-12-08 04:07 UTC_
 
 [Next Page ⏩](WBG_APAC_page_2.md)
+
+---
+
+## [Advanced Packaging, AI Chip Development Driving Merck’s Materials Innovation](https://www.eetasia.com/advanced-packaging-ai-chip-development-driving-mercks-materials-innovation/)
+**Published:** Mon, 07 Dec 2026 23:29:06 +0000
+
+<p>AI chip demand, advanced packaging and faster materials development are reshaping Merck's semiconductor technology strategy.</p>
+<p>The post <a href="https://www.eetasia.com/advanced-packaging-ai-chip-development-driving-mercks-materials-innovation/">Advanced Packaging, AI Chip Development Driving Merck&#8217;s Materials Innovation</a> appeared first on <a href="https://www.eetasia.com">EE Times Asia</a>.</p>
 
 ---
 
@@ -14,19 +22,35 @@ _Last updated: 2026-12-07 13:51 UTC_
 
 ---
 
-## [Taiwan’s LOT Alliance Extends Patent Protection Through Global Network](https://www.eetasia.com/taiwans-lot-alliance-extends-patent-protection-through-global-network/)
-**Published:** Fri, 04 Dec 2026 01:56:49 +0000
+## [Fujifilm Begins Sample Production of Film-Type Polyimide for Advanced Packaging](https://www.semiconductor-digest.com/fujifilm-begins-sample-production-of-film-type-polyimide-for-advanced-packaging/?utm_source=rss&utm_medium=rss&utm_campaign=fujifilm-begins-sample-production-of-film-type-polyimide-for-advanced-packaging)
+**Published:** Mon, 07 Dec 2026 17:40:29 +0000
 
-<p>Partnership with LOT Network gives Taiwanese semiconductor and electronics companies broader protection against patent litigation by non-practicing entities.</p>
-<p>The post <a href="https://www.eetasia.com/taiwans-lot-alliance-extends-patent-protection-through-global-network/">Taiwan&#8217;s LOT Alliance Extends Patent Protection Through Global Network</a> appeared first on <a href="https://www.eetasia.com">EE Times Asia</a>.</p>
+<p>FUJIFILM Corporation has begun producing samples of film-type photosensitive polyimide for advanced semiconductor packaging, a new addition to its ZEMATES lineup of photosensitive insulating materials.</p>
+<p>The post <a href="https://www.semiconductor-digest.com/fujifilm-begins-sample-production-of-film-type-polyimide-for-advanced-packaging/">Fujifilm Begins Sample Production of Film-Type Polyimide for Advanced Packaging</a> appeared first on <a href="https://www.semiconductor-digest.com">Semiconductor Digest</a>.</p>
 
 ---
 
-## [SEMI: Global Semiconductor Equipment Billings Up 45% YoY 3Q 2026](https://www.eetasia.com/semi-global-semiconductor-equipment-billings-up-45-yoy-3q-2026/)
-**Published:** Fri, 04 Dec 2026 01:53:59 +0000
+## [Palomino Laboratories Expands Semiconductor Design Operations in U.S. and India](https://www.semiconductor-digest.com/palomino-laboratories-expands-semiconductor-design-operations-in-u-s-and-india/?utm_source=rss&utm_medium=rss&utm_campaign=palomino-laboratories-expands-semiconductor-design-operations-in-u-s-and-india)
+**Published:** Mon, 07 Dec 2026 17:36:30 +0000
 
-<p>Global semiconductor equipment billings increased by 45% year-over-year to $48.84 billion in the third quarter of 2026.</p>
-<p>The post <a href="https://www.eetasia.com/semi-global-semiconductor-equipment-billings-up-45-yoy-3q-2026/">SEMI: Global Semiconductor Equipment Billings Up 45% YoY 3Q 2026</a> appeared first on <a href="https://www.eetasia.com">EE Times Asia</a>.</p>
+<p>Palomino Laboratories, Inc., an artificial intelligence (AI) interconnect technology company, today announced the opening of two new design centers: the Company’s Silicon Valley Design Center in Santa Clara, California, and its Bangalore Engineering Center (BEC), located in central Bengaluru, India.</p>
+<p>The post <a href="https://www.semiconductor-digest.com/palomino-laboratories-expands-semiconductor-design-operations-in-u-s-and-india/">Palomino Laboratories Expands Semiconductor Design Operations in U.S. and India</a> appeared first on <a href="https://www.semiconductor-digest.com">Semiconductor Digest</a>.</p>
+
+---
+
+## [Deca Technologies and Nikon Explore Adaptive Patterning for Advanced Packaging Lithography](https://www.semiconductor-digest.com/deca-technologies-and-nikon-explore-adaptive-patterning-for-advanced-packaging-lithography/?utm_source=rss&utm_medium=rss&utm_campaign=deca-technologies-and-nikon-explore-adaptive-patterning-for-advanced-packaging-lithography)
+**Published:** Mon, 07 Dec 2026 17:26:50 +0000
+
+<p> Deca Technologies Inc. (Deca), a U.S.-based provider of advanced packaging technology to the semiconductor industry, has signed a memorandum of understanding (MOU) with Nikon Corporation involving its Adaptive Patterning technology.</p>
+<p>The post <a href="https://www.semiconductor-digest.com/deca-technologies-and-nikon-explore-adaptive-patterning-for-advanced-packaging-lithography/">Deca Technologies and Nikon Explore Adaptive Patterning for Advanced Packaging Lithography</a> appeared first on <a href="https://www.semiconductor-digest.com">Semiconductor Digest</a>.</p>
+
+---
+
+## [Advantest Introduces Edge AI Platform for Semiconductor Test Operations](https://www.semiconductor-digest.com/advantest-introduces-edge-ai-platform-for-semiconductor-test-operations/?utm_source=rss&utm_medium=rss&utm_campaign=advantest-introduces-edge-ai-platform-for-semiconductor-test-operations)
+**Published:** Mon, 07 Dec 2026 17:22:15 +0000
+
+<p>Semiconductor test equipment supplier Advantest Corporation today announced the next-generation ACS Edge 4.0—AI-Powered Edge, a core component of the Advantest Cloud Solutions Real-Time Data Infrastructure (ACS RTDI).</p>
+<p>The post <a href="https://www.semiconductor-digest.com/advantest-introduces-edge-ai-platform-for-semiconductor-test-operations/">Advantest Introduces Edge AI Platform for Semiconductor Test Operations</a> appeared first on <a href="https://www.semiconductor-digest.com">Semiconductor Digest</a>.</p>
 
 ---
 
@@ -59,30 +83,6 @@ _Last updated: 2026-12-07 13:51 UTC_
 
 <p>Taiyo Holdings Co., Ltd. presented a paper on Friday, December 4, 2026, at the IEEE 28th Electronics Packaging Technology Conference (EPTC 2026), an international conference on electronics packaging technology held in Singapore, concerning the “FPIM Series”, a nextgeneration semiconductor packaging material.</p>
 <p>The post <a href="https://www.semiconductor-digest.com/taiyo-and-imec-demonstrate-500nm-redistribution-layers-on-300mm-wafers/">Taiyo and imec Demonstrate 500nm Redistribution Layers on 300mm Wafers</a> appeared first on <a href="https://www.semiconductor-digest.com">Semiconductor Digest</a>.</p>
-
----
-
-## [GlobalFoundries Unveils Two New Chip Platforms to Power the Next Generation of AI](https://www.semiconductor-digest.com/globalfoundries-unveils-two-new-chip-platforms-to-power-the-next-generation-of-ai/?utm_source=rss&utm_medium=rss&utm_campaign=globalfoundries-unveils-two-new-chip-platforms-to-power-the-next-generation-of-ai)
-**Published:** Thu, 03 Dec 2026 23:19:33 +0000
-
-<p>As part of GF’s comprehensive BCD portfolio, both platforms advance GF’s power management solutions across the full AI data center power chain with best-in-class performance.</p>
-<p>The post <a href="https://www.semiconductor-digest.com/globalfoundries-unveils-two-new-chip-platforms-to-power-the-next-generation-of-ai/">GlobalFoundries Unveils Two New Chip Platforms to Power the Next Generation of AI</a> appeared first on <a href="https://www.semiconductor-digest.com">Semiconductor Digest</a>.</p>
-
----
-
-## [Micross Launches U.S.-Based 300mm Wafer Bumping Capability](https://www.semiconductor-digest.com/micross-launches-u-s-based-300mm-wafer-bumping-capability/?utm_source=rss&utm_medium=rss&utm_campaign=micross-launches-u-s-based-300mm-wafer-bumping-capability)
-**Published:** Thu, 03 Dec 2026 23:15:45 +0000
-
-<p>Micross Components, a global provider of Hi-Rel microelectronic products and services for aerospace, defense, space, medical, and industrial applications, today announced a major capability upgrade at its Durham facility, where the company is now providing 300mm wafer bumping for advanced packaging applications.</p>
-<p>The post <a href="https://www.semiconductor-digest.com/micross-launches-u-s-based-300mm-wafer-bumping-capability/">Micross Launches U.S.-Based 300mm Wafer Bumping Capability</a> appeared first on <a href="https://www.semiconductor-digest.com">Semiconductor Digest</a>.</p>
-
----
-
-## [Hitachi High-Tech and Fractilia Aim to Automate EUV Pattern Metrology](https://www.semiconductor-digest.com/hitachi-high-tech-and-fractilia-aim-to-automate-euv-pattern-metrology/?utm_source=rss&utm_medium=rss&utm_campaign=hitachi-high-tech-and-fractilia-aim-to-automate-euv-pattern-metrology)
-**Published:** Thu, 03 Dec 2026 23:07:24 +0000
-
-<p>The joint work involves integrating equipment platforms and software in service of evolving measurement systems that contribute to process controls and yield improvements in high-volume manufacturing by leading semiconductor device manufacturers, and developing it as a technology to support the HMAX Industry for Semiconductors.</p>
-<p>The post <a href="https://www.semiconductor-digest.com/hitachi-high-tech-and-fractilia-aim-to-automate-euv-pattern-metrology/">Hitachi High-Tech and Fractilia Aim to Automate EUV Pattern Metrology</a> appeared first on <a href="https://www.semiconductor-digest.com">Semiconductor Digest</a>.</p>
 
 ---
 
