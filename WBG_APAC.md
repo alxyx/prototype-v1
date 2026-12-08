@@ -1,6 +1,6 @@
 # 🌏 Wide Bandgap Semiconductor Updates - APAC Region (Page 1/12)
 
-_Last updated: 2026-12-08 04:07 UTC_
+_Last updated: 2026-12-08 16:22 UTC_
 
 [Next Page ⏩](WBG_APAC_page_2.md)
 
@@ -11,14 +11,6 @@ _Last updated: 2026-12-08 04:07 UTC_
 
 <p>AI chip demand, advanced packaging and faster materials development are reshaping Merck's semiconductor technology strategy.</p>
 <p>The post <a href="https://www.eetasia.com/advanced-packaging-ai-chip-development-driving-mercks-materials-innovation/">Advanced Packaging, AI Chip Development Driving Merck&#8217;s Materials Innovation</a> appeared first on <a href="https://www.eetasia.com">EE Times Asia</a>.</p>
-
----
-
-## [Bridging the Digital and Physical: How Avnet is Supporting the Era of Physical AI](https://www.eetasia.com/bridging-the-digital-and-physical-how-avnet-is-supporting-the-era-of-physical-ai/)
-**Published:** Sun, 06 Dec 2026 23:00:53 +0000
-
-<p>Avnet supports Physical AI development by connecting components, engineering expertise and supply-chain capabilities to accelerate real-world deployment.</p>
-<p>The post <a href="https://www.eetasia.com/bridging-the-digital-and-physical-how-avnet-is-supporting-the-era-of-physical-ai/">Bridging the Digital and Physical: How Avnet is Supporting the Era of Physical AI</a> appeared first on <a href="https://www.eetasia.com">EE Times Asia</a>.</p>
 
 ---
 
@@ -83,6 +75,14 @@ _Last updated: 2026-12-08 04:07 UTC_
 
 <p>Taiyo Holdings Co., Ltd. presented a paper on Friday, December 4, 2026, at the IEEE 28th Electronics Packaging Technology Conference (EPTC 2026), an international conference on electronics packaging technology held in Singapore, concerning the “FPIM Series”, a nextgeneration semiconductor packaging material.</p>
 <p>The post <a href="https://www.semiconductor-digest.com/taiyo-and-imec-demonstrate-500nm-redistribution-layers-on-300mm-wafers/">Taiyo and imec Demonstrate 500nm Redistribution Layers on 300mm Wafers</a> appeared first on <a href="https://www.semiconductor-digest.com">Semiconductor Digest</a>.</p>
+
+---
+
+## [GlobalFoundries Unveils Two New Chip Platforms to Power the Next Generation of AI](https://www.semiconductor-digest.com/globalfoundries-unveils-two-new-chip-platforms-to-power-the-next-generation-of-ai/?utm_source=rss&utm_medium=rss&utm_campaign=globalfoundries-unveils-two-new-chip-platforms-to-power-the-next-generation-of-ai)
+**Published:** Thu, 03 Dec 2026 23:19:33 +0000
+
+<p>As part of GF’s comprehensive BCD portfolio, both platforms advance GF’s power management solutions across the full AI data center power chain with best-in-class performance.</p>
+<p>The post <a href="https://www.semiconductor-digest.com/globalfoundries-unveils-two-new-chip-platforms-to-power-the-next-generation-of-ai/">GlobalFoundries Unveils Two New Chip Platforms to Power the Next Generation of AI</a> appeared first on <a href="https://www.semiconductor-digest.com">Semiconductor Digest</a>.</p>
 
 ---
 
