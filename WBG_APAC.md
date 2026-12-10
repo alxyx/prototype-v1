@@ -1,16 +1,72 @@
 # 🌏 Wide Bandgap Semiconductor Updates - APAC Region (Page 1/12)
 
-_Last updated: 2026-12-09 02:27 UTC_
+_Last updated: 2026-12-10 06:18 UTC_
 
 [Next Page ⏩](WBG_APAC_page_2.md)
 
 ---
 
-## [Advanced Packaging, AI Chip Development Driving Merck’s Materials Innovation](https://www.eetasia.com/advanced-packaging-ai-chip-development-driving-mercks-materials-innovation/)
-**Published:** Mon, 07 Dec 2026 23:29:06 +0000
+## [USI Develops Pre-mold Power Platform for PCB-embedded SiC and GaN Devices](https://www.eetasia.com/usi-develops-pre-mold-power-platform-for-pcb-embedded-sic-and-gan-devices/)
+**Published:** Thu, 10 Dec 2026 02:22:31 +0000
 
-<p>AI chip demand, advanced packaging and faster materials development are reshaping Merck's semiconductor technology strategy.</p>
-<p>The post <a href="https://www.eetasia.com/advanced-packaging-ai-chip-development-driving-mercks-materials-innovation/">Advanced Packaging, AI Chip Development Driving Merck&#8217;s Materials Innovation</a> appeared first on <a href="https://www.eetasia.com">EE Times Asia</a>.</p>
+<p>The platform combines chip embedding, silver sintering and precision grinding to reduce inverter size and improve manufacturing control.</p>
+<p>The post <a href="https://www.eetasia.com/usi-develops-pre-mold-power-platform-for-pcb-embedded-sic-and-gan-devices/">USI Develops Pre-mold Power Platform for PCB-embedded SiC and GaN Devices</a> appeared first on <a href="https://www.eetasia.com">EE Times Asia</a>.</p>
+
+---
+
+## [SEMI: Global Chip Equipment Sales Forecast to Hit Record $279B in 2028](https://www.eetasia.com/semi-global-chip-equipment-sales-forecast-to-hit-record-279b-in-2028/)
+**Published:** Wed, 09 Dec 2026 02:54:40 +0000
+
+<p>Global sales of total semiconductor manufacturing equipment by original equipment manufacturers (OEMs) are forecast to reach a record high of $182 billion in 2026, growing by 35.1% year-on-year from the prior record of $134.7 billion, according to SEMI&#8217;s Year-End Total Semiconductor Equipment Forecast – OEM Perspective, which was announced at SEMICON Japan 2026. Growth in semiconductor [&#8230;]</p>
+<p>The post <a href="https://www.eetasia.com/semi-global-chip-equipment-sales-forecast-to-hit-record-279b-in-2028/">SEMI: Global Chip Equipment Sales Forecast to Hit Record $279B in 2028</a> appeared first on <a href="https://www.eetasia.com">EE Times Asia</a>.</p>
+
+---
+
+## [CEA-Leti Turns Chips Act Pilot Lines Toward AI’s Energy Problem](https://www.semiconductor-digest.com/cea-leti-turns-chips-act-pilot-lines-toward-ais-energy-problem/?utm_source=rss&utm_medium=rss&utm_campaign=cea-leti-turns-chips-act-pilot-lines-toward-ais-energy-problem)
+**Published:** Wed, 09 Dec 2026 20:57:56 +0000
+
+<p>At SEMICON Europa, CEA-Leti's CEO described how four years of Chips Act investment are becoming industrial programs, while one of its researchers showed how hafnium-oxide ferroelectric memory is scaling to advanced nodes.</p>
+<p>The post <a href="https://www.semiconductor-digest.com/cea-leti-turns-chips-act-pilot-lines-toward-ais-energy-problem/">CEA-Leti Turns Chips Act Pilot Lines Toward AI&#8217;s Energy Problem</a> appeared first on <a href="https://www.semiconductor-digest.com">Semiconductor Digest</a>.</p>
+
+---
+
+## [PsiQuantum and GlobalFoundries Expand Silicon Photonics Partnership](https://www.semiconductor-digest.com/psiquantum-and-globalfoundries-expand-silicon-photonics-partnership/?utm_source=rss&utm_medium=rss&utm_campaign=psiquantum-and-globalfoundries-expand-silicon-photonics-partnership)
+**Published:** Wed, 09 Dec 2026 20:03:39 +0000
+
+<p>PsiQuantum and GlobalFoundries today announced a three-year extension and expansion of their silicon photonics partnership to advance the development and manufacturing of leading-edge silicon photonic technologies for utility-scale, fault-tolerant quantum computers.</p>
+<p>The post <a href="https://www.semiconductor-digest.com/psiquantum-and-globalfoundries-expand-silicon-photonics-partnership/">PsiQuantum and GlobalFoundries Expand Silicon Photonics Partnership</a> appeared first on <a href="https://www.semiconductor-digest.com">Semiconductor Digest</a>.</p>
+
+---
+
+## [University of Houston Researchers Bring New Dimension to Semiconductor Manufacturing](https://www.semiconductor-digest.com/university-of-houston-researchers-bring-new-dimension-to-semiconductor-manufacturing/?utm_source=rss&utm_medium=rss&utm_campaign=university-of-houston-researchers-bring-new-dimension-to-semiconductor-manufacturing)
+**Published:** Wed, 09 Dec 2026 20:02:19 +0000
+
+<p>Researchers at the University of Houston have developed a new semiconductor manufacturing technique that transforms flat silicon wafers into complex 3D structures — much like the pages of a pop-up book — potentially paving the way for smaller, more sophisticated electronic, optical and medical devices.</p>
+<p>The post <a href="https://www.semiconductor-digest.com/university-of-houston-researchers-bring-new-dimension-to-semiconductor-manufacturing/">University of Houston Researchers Bring New Dimension to Semiconductor Manufacturing</a> appeared first on <a href="https://www.semiconductor-digest.com">Semiconductor Digest</a>.</p>
+
+---
+
+## [Meet Today’s Engineering Students Who Are Building Our Future](https://www.semiconductor-digest.com/meet-todays-engineering-students-who-are-building-our-future/?utm_source=rss&utm_medium=rss&utm_campaign=meet-todays-engineering-students-who-are-building-our-future)
+**Published:** Wed, 09 Dec 2026 18:55:32 +0000
+
+<p>Y.C. Wang, who directs global academic programs at DigiKey, shares the stories of engineering students met through the company’s ambassador program.</p>
+<p>The post <a href="https://www.semiconductor-digest.com/meet-todays-engineering-students-who-are-building-our-future/">Meet Today’s Engineering Students Who Are Building Our Future</a> appeared first on <a href="https://www.semiconductor-digest.com">Semiconductor Digest</a>.</p>
+
+---
+
+## [Imec: Scaling AI Will Take More Than Bigger Data Centers](https://www.semiconductor-digest.com/imec-scaling-ai-will-take-more-than-bigger-data-centers/?utm_source=rss&utm_medium=rss&utm_campaign=imec-scaling-ai-will-take-more-than-bigger-data-centers)
+**Published:** Wed, 09 Dec 2026 18:47:59 +0000
+
+<p>Two imec leaders at SEMICON Europa make the case that AI needs innovation in process technology, fabric, architecture and algorithms at once, and that Europe has an opening to lead.</p>
+<p>The post <a href="https://www.semiconductor-digest.com/imec-scaling-ai-will-take-more-than-bigger-data-centers/">Imec: Scaling AI Will Take More Than Bigger Data Centers</a> appeared first on <a href="https://www.semiconductor-digest.com">Semiconductor Digest</a>.</p>
+
+---
+
+## [Vistec Builds an E-Beam Swiss Knife](https://www.semiconductor-digest.com/vistec-builds-an-e-beam-swiss-knife/?utm_source=rss&utm_medium=rss&utm_campaign=vistec-builds-an-e-beam-swiss-knife)
+**Published:** Wed, 09 Dec 2026 16:40:44 +0000
+
+<p>Rather than compete with multi-beam mask writers at the leading edge, the Jena-based maker of variable shaped beam systems keeps its tools flexible and speeds them up with cell projection. That approach serves a growing list of applications, from RF transistors and data center lasers to qubits, plasmonic sensors and meta-optics.</p>
+<p>The post <a href="https://www.semiconductor-digest.com/vistec-builds-an-e-beam-swiss-knife/">Vistec Builds an E-Beam Swiss Knife</a> appeared first on <a href="https://www.semiconductor-digest.com">Semiconductor Digest</a>.</p>
 
 ---
 
@@ -27,62 +83,6 @@ _Last updated: 2026-12-09 02:27 UTC_
 
 <p>AIXTRON SE has received a repeat order for multiple GaN systems from Renesas.</p>
 <p>The post <a href="https://www.semiconductor-digest.com/aixtron-receives-repeat-gan-equipment-order-from-renesas-for-ai-power-devices/">AIXTRON Receives Repeat GaN Equipment Order from Renesas for AI Power Devices</a> appeared first on <a href="https://www.semiconductor-digest.com">Semiconductor Digest</a>.</p>
-
----
-
-## [Beacon Photonics Raises $20 Million to Deliver Chip-Scale Laser Systems on Silicon](https://www.semiconductor-digest.com/beacon-photonics-raises-20-million-to-deliver-chip-scale-laser-systems-on-silicon/?utm_source=rss&utm_medium=rss&utm_campaign=beacon-photonics-raises-20-million-to-deliver-chip-scale-laser-systems-on-silicon)
-**Published:** Tue, 08 Dec 2026 22:59:30 +0000
-
-<p>Backed by Playground Global and DCVC, the company is commercializing breakthrough integrated photonics technology to scale precision lasers for quantum computing, AI infrastructure and defense.</p>
-<p>The post <a href="https://www.semiconductor-digest.com/beacon-photonics-raises-20-million-to-deliver-chip-scale-laser-systems-on-silicon/">Beacon Photonics Raises $20 Million to Deliver Chip-Scale Laser Systems on Silicon</a> appeared first on <a href="https://www.semiconductor-digest.com">Semiconductor Digest</a>.</p>
-
----
-
-## [SEMI Foundation Launches Industry-Validated Semiconductor Credentials to Strengthen U.S. Workforce Readiness](https://www.semiconductor-digest.com/semi-foundation-launches-industry-validated-semiconductor-credentials-to-strengthen-u-s-workforce-readiness/?utm_source=rss&utm_medium=rss&utm_campaign=semi-foundation-launches-industry-validated-semiconductor-credentials-to-strengthen-u-s-workforce-readiness)
-**Published:** Tue, 08 Dec 2026 22:44:54 +0000
-
-<p>Developed with input from experts across 48 companies, new assessments provide accessible pathways to validate technical skills for semiconductor manufacturing careers.</p>
-<p>The post <a href="https://www.semiconductor-digest.com/semi-foundation-launches-industry-validated-semiconductor-credentials-to-strengthen-u-s-workforce-readiness/">SEMI Foundation Launches Industry-Validated Semiconductor Credentials to Strengthen U.S. Workforce Readiness</a> appeared first on <a href="https://www.semiconductor-digest.com">Semiconductor Digest</a>.</p>
-
----
-
-## [SEMI Foundation and NSF Open Second National RFP to Expand Microelectronics Workforce Development Network](https://www.semiconductor-digest.com/semi-foundation-and-nsf-open-second-national-rfp-to-expand-microelectronics-workforce-development-network/?utm_source=rss&utm_medium=rss&utm_campaign=semi-foundation-and-nsf-open-second-national-rfp-to-expand-microelectronics-workforce-development-network)
-**Published:** Tue, 08 Dec 2026 22:42:47 +0000
-
-<p>NSF commits an additional $40 million to the National Network for Microelectronics Education (NNME), supporting two new Regional Nodes. Informational webinar scheduled for December 18 at 2:00 p.m. ET.</p>
-<p>The post <a href="https://www.semiconductor-digest.com/semi-foundation-and-nsf-open-second-national-rfp-to-expand-microelectronics-workforce-development-network/">SEMI Foundation and NSF Open Second National RFP to Expand Microelectronics Workforce Development Network</a> appeared first on <a href="https://www.semiconductor-digest.com">Semiconductor Digest</a>.</p>
-
----
-
-## [Fujifilm Begins Sample Production of Film-Type Polyimide for Advanced Packaging](https://www.semiconductor-digest.com/fujifilm-begins-sample-production-of-film-type-polyimide-for-advanced-packaging/?utm_source=rss&utm_medium=rss&utm_campaign=fujifilm-begins-sample-production-of-film-type-polyimide-for-advanced-packaging)
-**Published:** Mon, 07 Dec 2026 17:40:29 +0000
-
-<p>FUJIFILM Corporation has begun producing samples of film-type photosensitive polyimide for advanced semiconductor packaging, a new addition to its ZEMATES lineup of photosensitive insulating materials.</p>
-<p>The post <a href="https://www.semiconductor-digest.com/fujifilm-begins-sample-production-of-film-type-polyimide-for-advanced-packaging/">Fujifilm Begins Sample Production of Film-Type Polyimide for Advanced Packaging</a> appeared first on <a href="https://www.semiconductor-digest.com">Semiconductor Digest</a>.</p>
-
----
-
-## [Palomino Laboratories Expands Semiconductor Design Operations in U.S. and India](https://www.semiconductor-digest.com/palomino-laboratories-expands-semiconductor-design-operations-in-u-s-and-india/?utm_source=rss&utm_medium=rss&utm_campaign=palomino-laboratories-expands-semiconductor-design-operations-in-u-s-and-india)
-**Published:** Mon, 07 Dec 2026 17:36:30 +0000
-
-<p>Palomino Laboratories, Inc., an artificial intelligence (AI) interconnect technology company, today announced the opening of two new design centers: the Company’s Silicon Valley Design Center in Santa Clara, California, and its Bangalore Engineering Center (BEC), located in central Bengaluru, India.</p>
-<p>The post <a href="https://www.semiconductor-digest.com/palomino-laboratories-expands-semiconductor-design-operations-in-u-s-and-india/">Palomino Laboratories Expands Semiconductor Design Operations in U.S. and India</a> appeared first on <a href="https://www.semiconductor-digest.com">Semiconductor Digest</a>.</p>
-
----
-
-## [Deca Technologies and Nikon Explore Adaptive Patterning for Advanced Packaging Lithography](https://www.semiconductor-digest.com/deca-technologies-and-nikon-explore-adaptive-patterning-for-advanced-packaging-lithography/?utm_source=rss&utm_medium=rss&utm_campaign=deca-technologies-and-nikon-explore-adaptive-patterning-for-advanced-packaging-lithography)
-**Published:** Mon, 07 Dec 2026 17:26:50 +0000
-
-<p> Deca Technologies Inc. (Deca), a U.S.-based provider of advanced packaging technology to the semiconductor industry, has signed a memorandum of understanding (MOU) with Nikon Corporation involving its Adaptive Patterning technology.</p>
-<p>The post <a href="https://www.semiconductor-digest.com/deca-technologies-and-nikon-explore-adaptive-patterning-for-advanced-packaging-lithography/">Deca Technologies and Nikon Explore Adaptive Patterning for Advanced Packaging Lithography</a> appeared first on <a href="https://www.semiconductor-digest.com">Semiconductor Digest</a>.</p>
-
----
-
-## [Advantest Introduces Edge AI Platform for Semiconductor Test Operations](https://www.semiconductor-digest.com/advantest-introduces-edge-ai-platform-for-semiconductor-test-operations/?utm_source=rss&utm_medium=rss&utm_campaign=advantest-introduces-edge-ai-platform-for-semiconductor-test-operations)
-**Published:** Mon, 07 Dec 2026 17:22:15 +0000
-
-<p>Semiconductor test equipment supplier Advantest Corporation today announced the next-generation ACS Edge 4.0—AI-Powered Edge, a core component of the Advantest Cloud Solutions Real-Time Data Infrastructure (ACS RTDI).</p>
-<p>The post <a href="https://www.semiconductor-digest.com/advantest-introduces-edge-ai-platform-for-semiconductor-test-operations/">Advantest Introduces Edge AI Platform for Semiconductor Test Operations</a> appeared first on <a href="https://www.semiconductor-digest.com">Semiconductor Digest</a>.</p>
 
 ---
 
