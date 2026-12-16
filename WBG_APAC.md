@@ -1,8 +1,24 @@
 # 🌏 Wide Bandgap Semiconductor Updates - APAC Region (Page 1/13)
 
-_Last updated: 2026-12-15 14:28 UTC_
+_Last updated: 2026-12-16 08:08 UTC_
 
 [Next Page ⏩](WBG_APAC_page_2.md)
+
+---
+
+## [Renesas to Acquire Sharp’s Kameyama Plant to Expand Power Chip Production](https://www.eetasia.com/renesas-to-acquire-sharps-kameyama-plant-to-expand-power-chip-production/)
+**Published:** Wed, 16 Dec 2026 03:13:47 +0000
+
+<p>The acquisition will give Renesas 300mm wafer manufacturing capacity for power semiconductors, targeting AI data centers and other markets.</p>
+<p>The post <a href="https://www.eetasia.com/renesas-to-acquire-sharps-kameyama-plant-to-expand-power-chip-production/">Renesas to Acquire Sharp&#8217;s Kameyama Plant to Expand Power Chip Production</a> appeared first on <a href="https://www.eetasia.com">EE Times Asia</a>.</p>
+
+---
+
+## [ASI Powering Implantable Medical Devices with Ultra-low-power ASICs](https://www.eetasia.com/asi-powering-implantable-medical-devices-with-ultra-low-power-asics/)
+**Published:** Tue, 15 Dec 2026 23:18:30 +0000
+
+<p>ASI develops ultra-low-power mixed-signal ASICs for implantable devices that must operate reliably for decades.</p>
+<p>The post <a href="https://www.eetasia.com/asi-powering-implantable-medical-devices-with-ultra-low-power-asics/">ASI Powering Implantable Medical Devices with Ultra-low-power ASICs</a> appeared first on <a href="https://www.eetasia.com">EE Times Asia</a>.</p>
 
 ---
 
@@ -30,59 +46,43 @@ _Last updated: 2026-12-15 14:28 UTC_
 
 ---
 
-## [Altera Named Most Respected Private Semiconductor Company at 2026 GSA Awards](https://www.eetasia.com/altera-named-most-respected-private-semiconductor-company-at-2026-gsa-awards/)
-**Published:** Tue, 15 Dec 2026 02:04:20 +0000
+## [CEA-Leti Presents First CMOS-Compatible Hybrid Bonding Of Active GaN RF Transistors onto a 300 mm Silicon Wafer](https://www.semiconductor-digest.com/cea-leti-presents-first-cmos-compatible-hybrid-bonding-of-active-gan-rf-transistors-onto-a-300-mm-silicon-wafer/?utm_source=rss&utm_medium=rss&utm_campaign=cea-leti-presents-first-cmos-compatible-hybrid-bonding-of-active-gan-rf-transistors-onto-a-300-mm-silicon-wafer)
+**Published:** Tue, 15 Dec 2026 19:33:14 +0000
 
-<p>GSA recognition highlights Altera's FPGA applications in data center infrastructure and real-time processing for physical AI systems.</p>
-<p>The post <a href="https://www.eetasia.com/altera-named-most-respected-private-semiconductor-company-at-2026-gsa-awards/">Altera Named Most Respected Private Semiconductor Company at 2026 GSA Awards</a> appeared first on <a href="https://www.eetasia.com">EE Times Asia</a>.</p>
-
----
-
-## [Lattice Semiconductor Receives GSA’s Most Respected Public Company Award](https://www.eetasia.com/lattice-semiconductor-receives-gsas-most-respected-public-company-award/)
-**Published:** Mon, 14 Dec 2026 02:39:44 +0000
-
-<p>The FPGA supplier receives its seventh Global Semiconductor Alliance award, highlighting industry recognition of its business performance.</p>
-<p>The post <a href="https://www.eetasia.com/lattice-semiconductor-receives-gsas-most-respected-public-company-award/">Lattice Semiconductor Receives GSA&#8217;s Most Respected Public Company Award</a> appeared first on <a href="https://www.eetasia.com">EE Times Asia</a>.</p>
+<p>IEDM paper reports amplifier output of 4.69 W/mm at 28 GHz and interconnects about 12 times smaller than copper pillars.</p>
+<p>The post <a href="https://www.semiconductor-digest.com/cea-leti-presents-first-cmos-compatible-hybrid-bonding-of-active-gan-rf-transistors-onto-a-300-mm-silicon-wafer/">CEA-Leti Presents First CMOS-Compatible Hybrid Bonding Of Active GaN RF Transistors onto a 300 mm Silicon Wafer</a> appeared first on <a href="https://www.semiconductor-digest.com">Semiconductor Digest</a>.</p>
 
 ---
 
-## [Global Semiconductor Equipment Sales Projected to Reach a Record of $279 Billion in 2028](https://www.semiconductor-digest.com/global-semiconductor-equipment-sales-projected-to-reach-a-record-of-279-billion-in-2028/?utm_source=rss&utm_medium=rss&utm_campaign=global-semiconductor-equipment-sales-projected-to-reach-a-record-of-279-billion-in-2028)
-**Published:** Mon, 14 Dec 2026 22:25:37 +0000
+## [Lam Research Teams Up with Arizona State University to Prepare Future Semiconductor Engineers for the AI Era](https://www.semiconductor-digest.com/lam-research-teams-up-with-arizona-state-university-to-prepare-future-semiconductor-engineers-for-the-ai-era/?utm_source=rss&utm_medium=rss&utm_campaign=lam-research-teams-up-with-arizona-state-university-to-prepare-future-semiconductor-engineers-for-the-ai-era)
+**Published:** Tue, 15 Dec 2026 19:27:14 +0000
 
-<p>Global sales of total semiconductor manufacturing equipment by original equipment manufacturers (OEMs) are forecast to reach a record high of $182 billion in 2026, growing 35.1% year-on-year from the prior record of $134.7 billion.</p>
-<p>The post <a href="https://www.semiconductor-digest.com/global-semiconductor-equipment-sales-projected-to-reach-a-record-of-279-billion-in-2028/">Global Semiconductor Equipment Sales Projected to Reach a Record of $279 Billion in 2028</a> appeared first on <a href="https://www.semiconductor-digest.com">Semiconductor Digest</a>.</p>
-
----
-
-## [French Researchers Turn ReRAM Programming Noise into an Engine for On-Chip AI Learning](https://www.semiconductor-digest.com/french-researchers-turn-reram-programming-noise-into-an-engine-for-on-chip-ai-learning/?utm_source=rss&utm_medium=rss&utm_campaign=french-researchers-turn-reram-programming-noise-into-an-engine-for-on-chip-ai-learning)
-**Published:** Mon, 14 Dec 2026 22:20:50 +0000
-
-<p>IEDM 2026 presentation shows a chip that learns by exploiting the variability in its own memory instead of suppressing it.</p>
-<p>The post <a href="https://www.semiconductor-digest.com/french-researchers-turn-reram-programming-noise-into-an-engine-for-on-chip-ai-learning/">French Researchers Turn ReRAM Programming Noise into an Engine for On-Chip AI Learning</a> appeared first on <a href="https://www.semiconductor-digest.com">Semiconductor Digest</a>.</p>
+<p>Lam Research Corp. today announced that it is collaborating with Arizona State University to support new curricula and immersive learning experiences to help prepare aspiring engineers for careers in semiconductor manufacturing.</p>
+<p>The post <a href="https://www.semiconductor-digest.com/lam-research-teams-up-with-arizona-state-university-to-prepare-future-semiconductor-engineers-for-the-ai-era/">Lam Research Teams Up with Arizona State University to Prepare Future Semiconductor Engineers for the AI Era</a> appeared first on <a href="https://www.semiconductor-digest.com">Semiconductor Digest</a>.</p>
 
 ---
 
-## [Why CMP Needs an Inline Answer to Slurry Agglomeration](https://www.semiconductor-digest.com/why-cmp-needs-an-inline-answer-to-slurry-agglomeration/?utm_source=rss&utm_medium=rss&utm_campaign=why-cmp-needs-an-inline-answer-to-slurry-agglomeration)
-**Published:** Mon, 14 Dec 2026 17:13:21 +0000
+## [Renesas Announces Fab Purchase Agreement for Power Semiconductors for Data Centers](https://www.semiconductor-digest.com/renesas-announces-fab-purchase-agreement-for-power-semiconductors-for-data-centers/?utm_source=rss&utm_medium=rss&utm_campaign=renesas-announces-fab-purchase-agreement-for-power-semiconductors-for-data-centers)
+**Published:** Tue, 15 Dec 2026 19:24:11 +0000
 
-<p>Tolerance for slurry variability keeps shrinking as fab capacity grows and geometries tighten, and that the cost of failure is high.</p>
-<p>The post <a href="https://www.semiconductor-digest.com/why-cmp-needs-an-inline-answer-to-slurry-agglomeration/">Why CMP Needs an Inline Answer to Slurry Agglomeration</a> appeared first on <a href="https://www.semiconductor-digest.com">Semiconductor Digest</a>.</p>
-
----
-
-## [Why UV Lasers Are Ideal for Semiconductor Processing](https://www.semiconductor-digest.com/why-uv-lasers-are-ideal-for-semiconductor-processing/?utm_source=rss&utm_medium=rss&utm_campaign=why-uv-lasers-are-ideal-for-semiconductor-processing)
-**Published:** Mon, 14 Dec 2026 17:06:24 +0000
-
-<p>Thinner wafers, narrower dicing streets and more tightly packed components raise the stakes on heat, mechanical stress and contamination. </p>
-<p>The post <a href="https://www.semiconductor-digest.com/why-uv-lasers-are-ideal-for-semiconductor-processing/">Why UV Lasers Are Ideal for Semiconductor Processing</a> appeared first on <a href="https://www.semiconductor-digest.com">Semiconductor Digest</a>.</p>
+<p>Renesas Electronics Corporation, a supplier of advanced semiconductor solutions, and Sharp Corporation, a worldwide developer of innovative products and core technologies, today announced that they have entered into a real estate purchase and sale agreement in which Renesas will acquire the land, buildings and associated facilities of Sharp’s Kameyama Plant No. 2.</p>
+<p>The post <a href="https://www.semiconductor-digest.com/renesas-announces-fab-purchase-agreement-for-power-semiconductors-for-data-centers/">Renesas Announces Fab Purchase Agreement for Power Semiconductors for Data Centers</a> appeared first on <a href="https://www.semiconductor-digest.com">Semiconductor Digest</a>.</p>
 
 ---
 
-## [Faster Fabs Start with Smarter Infrastructure Planning](https://www.semiconductor-digest.com/faster-fabs-start-with-smarter-infrastructure-planning/?utm_source=rss&utm_medium=rss&utm_campaign=faster-fabs-start-with-smarter-infrastructure-planning)
-**Published:** Fri, 11 Dec 2026 15:01:26 +0000
+## [Connection Integrity in Semiconductor Gas and Fluid Delivery Systems](https://www.semiconductor-digest.com/connection-integrity-in-semiconductor-gas-and-fluid-delivery-systems/?utm_source=rss&utm_medium=rss&utm_campaign=connection-integrity-in-semiconductor-gas-and-fluid-delivery-systems)
+**Published:** Tue, 15 Dec 2026 14:05:40 +0000
 
-<p>Ketan Maroo of Black &#038; Veatch notes that more than 100 utility systems, from chemicals and gases to multiple grades of water and exhaust, must be planned around requirements that may keep changing.</p>
-<p>The post <a href="https://www.semiconductor-digest.com/faster-fabs-start-with-smarter-infrastructure-planning/">Faster Fabs Start with Smarter Infrastructure Planning</a> appeared first on <a href="https://www.semiconductor-digest.com">Semiconductor Digest</a>.</p>
+<p>As device geometries approach 2 nm, choosing how to join gas and fluid lines has become a system-level reliability decision rather than a simple mechanical one. </p>
+<p>The post <a href="https://www.semiconductor-digest.com/connection-integrity-in-semiconductor-gas-and-fluid-delivery-systems/">Connection Integrity in Semiconductor Gas and Fluid Delivery Systems</a> appeared first on <a href="https://www.semiconductor-digest.com">Semiconductor Digest</a>.</p>
+
+---
+
+## [Characterizing Particle Contamination Sources in Semiconductor Process Tools](https://www.semiconductor-digest.com/characterizing-particle-contamination-sources-in-semiconductor-process-tools/?utm_source=rss&utm_medium=rss&utm_campaign=characterizing-particle-contamination-sources-in-semiconductor-process-tools)
+**Published:** Tue, 15 Dec 2026 14:05:38 +0000
+
+<p>Particle contamination remains one of the main yield limiters at advanced nodes, and a large share of particle excursions starts inside process tools rather than in the cleanroom itself. </p>
+<p>The post <a href="https://www.semiconductor-digest.com/characterizing-particle-contamination-sources-in-semiconductor-process-tools/">Characterizing Particle Contamination Sources in Semiconductor Process Tools</a> appeared first on <a href="https://www.semiconductor-digest.com">Semiconductor Digest</a>.</p>
 
 ---
 
