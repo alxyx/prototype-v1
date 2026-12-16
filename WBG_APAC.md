@@ -1,6 +1,6 @@
-# 🌏 Wide Bandgap Semiconductor Updates - APAC Region (Page 1/13)
+# 🌏 Wide Bandgap Semiconductor Updates - APAC Region (Page 1/12)
 
-_Last updated: 2026-12-16 08:08 UTC_
+_Last updated: 2026-12-16 18:34 UTC_
 
 [Next Page ⏩](WBG_APAC_page_2.md)
 
@@ -46,6 +46,22 @@ _Last updated: 2026-12-16 08:08 UTC_
 
 ---
 
+## [The New Bottleneck Stack: How Materials, Substrates, Test and Capacity Now Control AI Supply](https://www.semiconductor-digest.com/the-new-bottleneck-stack-how-materials-substrates-test-and-capacity-now-control-ai-supply/?utm_source=rss&utm_medium=rss&utm_campaign=the-new-bottleneck-stack-how-materials-substrates-test-and-capacity-now-control-ai-supply)
+**Published:** Wed, 16 Dec 2026 14:05:36 +0000
+
+<p>According to Yole Group, the advanced packaging market was worth $55 billion in 2025 and is expected to double to $109 billion by 2031, when it should account for the majority of semiconductor packaging revenue</p>
+<p>The post <a href="https://www.semiconductor-digest.com/the-new-bottleneck-stack-how-materials-substrates-test-and-capacity-now-control-ai-supply/">The New Bottleneck Stack: How Materials, Substrates, Test and Capacity Now Control AI Supply</a> appeared first on <a href="https://www.semiconductor-digest.com">Semiconductor Digest</a>.</p>
+
+---
+
+## [High NA EUV Arrives in Albany: The Ecosystem Behind 2 nm and Beyond](https://www.semiconductor-digest.com/high-na-euv-arrives-in-albany-the-ecosystem-behind-2-nm-and-beyond/?utm_source=rss&utm_medium=rss&utm_campaign=high-na-euv-arrives-in-albany-the-ecosystem-behind-2-nm-and-beyond)
+**Published:** Wed, 16 Dec 2026 14:05:35 +0000
+
+<p>An ASML high NA scanner has been installed in the new NanoFab Reflection cleanroom at NY Creates’ Albany NanoTech Complex.</p>
+<p>The post <a href="https://www.semiconductor-digest.com/high-na-euv-arrives-in-albany-the-ecosystem-behind-2-nm-and-beyond/">High NA EUV Arrives in Albany: The Ecosystem Behind 2 nm and Beyond</a> appeared first on <a href="https://www.semiconductor-digest.com">Semiconductor Digest</a>.</p>
+
+---
+
 ## [CEA-Leti Presents First CMOS-Compatible Hybrid Bonding Of Active GaN RF Transistors onto a 300 mm Silicon Wafer](https://www.semiconductor-digest.com/cea-leti-presents-first-cmos-compatible-hybrid-bonding-of-active-gan-rf-transistors-onto-a-300-mm-silicon-wafer/?utm_source=rss&utm_medium=rss&utm_campaign=cea-leti-presents-first-cmos-compatible-hybrid-bonding-of-active-gan-rf-transistors-onto-a-300-mm-silicon-wafer)
 **Published:** Tue, 15 Dec 2026 19:33:14 +0000
 
@@ -67,22 +83,6 @@ _Last updated: 2026-12-16 08:08 UTC_
 
 <p>Renesas Electronics Corporation, a supplier of advanced semiconductor solutions, and Sharp Corporation, a worldwide developer of innovative products and core technologies, today announced that they have entered into a real estate purchase and sale agreement in which Renesas will acquire the land, buildings and associated facilities of Sharp’s Kameyama Plant No. 2.</p>
 <p>The post <a href="https://www.semiconductor-digest.com/renesas-announces-fab-purchase-agreement-for-power-semiconductors-for-data-centers/">Renesas Announces Fab Purchase Agreement for Power Semiconductors for Data Centers</a> appeared first on <a href="https://www.semiconductor-digest.com">Semiconductor Digest</a>.</p>
-
----
-
-## [Connection Integrity in Semiconductor Gas and Fluid Delivery Systems](https://www.semiconductor-digest.com/connection-integrity-in-semiconductor-gas-and-fluid-delivery-systems/?utm_source=rss&utm_medium=rss&utm_campaign=connection-integrity-in-semiconductor-gas-and-fluid-delivery-systems)
-**Published:** Tue, 15 Dec 2026 14:05:40 +0000
-
-<p>As device geometries approach 2 nm, choosing how to join gas and fluid lines has become a system-level reliability decision rather than a simple mechanical one. </p>
-<p>The post <a href="https://www.semiconductor-digest.com/connection-integrity-in-semiconductor-gas-and-fluid-delivery-systems/">Connection Integrity in Semiconductor Gas and Fluid Delivery Systems</a> appeared first on <a href="https://www.semiconductor-digest.com">Semiconductor Digest</a>.</p>
-
----
-
-## [Characterizing Particle Contamination Sources in Semiconductor Process Tools](https://www.semiconductor-digest.com/characterizing-particle-contamination-sources-in-semiconductor-process-tools/?utm_source=rss&utm_medium=rss&utm_campaign=characterizing-particle-contamination-sources-in-semiconductor-process-tools)
-**Published:** Tue, 15 Dec 2026 14:05:38 +0000
-
-<p>Particle contamination remains one of the main yield limiters at advanced nodes, and a large share of particle excursions starts inside process tools rather than in the cleanroom itself. </p>
-<p>The post <a href="https://www.semiconductor-digest.com/characterizing-particle-contamination-sources-in-semiconductor-process-tools/">Characterizing Particle Contamination Sources in Semiconductor Process Tools</a> appeared first on <a href="https://www.semiconductor-digest.com">Semiconductor Digest</a>.</p>
 
 ---
 
