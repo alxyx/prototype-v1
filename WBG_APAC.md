@@ -1,6 +1,6 @@
 # 🌏 Wide Bandgap Semiconductor Updates - APAC Region (Page 1/12)
 
-_Last updated: 2026-12-16 18:34 UTC_
+_Last updated: 2026-12-17 01:29 UTC_
 
 [Next Page ⏩](WBG_APAC_page_2.md)
 
@@ -38,11 +38,19 @@ _Last updated: 2026-12-16 18:34 UTC_
 
 ---
 
-## [Global Semiconductor Revenue Forecast to Approach $2T in 2026, says Omdia](https://www.eetasia.com/global-semiconductor-revenue-forecast-to-approach-2t-in-2026-says-omdia/)
-**Published:** Tue, 15 Dec 2026 02:18:56 +0000
+## [UMC and Silicon Box Demonstrate Integrated Panel-Level Packaging Platform](https://www.semiconductor-digest.com/umc-and-silicon-box-demonstrate-integrated-panel-level-packaging-platform/?utm_source=rss&utm_medium=rss&utm_campaign=umc-and-silicon-box-demonstrate-integrated-panel-level-packaging-platform)
+**Published:** Wed, 16 Dec 2026 21:45:23 +0000
 
-<p>AI demand and rising memory prices drove semiconductor revenue to $521.2 billion in third-quarter 2026, according to Omdia.</p>
-<p>The post <a href="https://www.eetasia.com/global-semiconductor-revenue-forecast-to-approach-2t-in-2026-says-omdia/">Global Semiconductor Revenue Forecast to Approach $2T in 2026, says Omdia</a> appeared first on <a href="https://www.eetasia.com">EE Times Asia</a>.</p>
+<p>Partnership brings together fan-out panel-level packaging and silicon power and interconnect technologies for scalable 2.5D and 3D integration.</p>
+<p>The post <a href="https://www.semiconductor-digest.com/umc-and-silicon-box-demonstrate-integrated-panel-level-packaging-platform/">UMC and Silicon Box Demonstrate Integrated Panel-Level Packaging Platform</a> appeared first on <a href="https://www.semiconductor-digest.com">Semiconductor Digest</a>.</p>
+
+---
+
+## [Micron and Apple Expand Partnership with American-made Memory](https://www.semiconductor-digest.com/micron-and-apple-expand-partnership-with-american-made-memory/?utm_source=rss&utm_medium=rss&utm_campaign=micron-and-apple-expand-partnership-with-american-made-memory)
+**Published:** Wed, 16 Dec 2026 21:39:54 +0000
+
+<p>The two companies will collaborate on memory for Apple cellular modems to be built in Micron’s Virginia fab.</p>
+<p>The post <a href="https://www.semiconductor-digest.com/micron-and-apple-expand-partnership-with-american-made-memory/">Micron and Apple Expand Partnership with American-made Memory</a> appeared first on <a href="https://www.semiconductor-digest.com">Semiconductor Digest</a>.</p>
 
 ---
 
@@ -75,14 +83,6 @@ _Last updated: 2026-12-16 18:34 UTC_
 
 <p>Lam Research Corp. today announced that it is collaborating with Arizona State University to support new curricula and immersive learning experiences to help prepare aspiring engineers for careers in semiconductor manufacturing.</p>
 <p>The post <a href="https://www.semiconductor-digest.com/lam-research-teams-up-with-arizona-state-university-to-prepare-future-semiconductor-engineers-for-the-ai-era/">Lam Research Teams Up with Arizona State University to Prepare Future Semiconductor Engineers for the AI Era</a> appeared first on <a href="https://www.semiconductor-digest.com">Semiconductor Digest</a>.</p>
-
----
-
-## [Renesas Announces Fab Purchase Agreement for Power Semiconductors for Data Centers](https://www.semiconductor-digest.com/renesas-announces-fab-purchase-agreement-for-power-semiconductors-for-data-centers/?utm_source=rss&utm_medium=rss&utm_campaign=renesas-announces-fab-purchase-agreement-for-power-semiconductors-for-data-centers)
-**Published:** Tue, 15 Dec 2026 19:24:11 +0000
-
-<p>Renesas Electronics Corporation, a supplier of advanced semiconductor solutions, and Sharp Corporation, a worldwide developer of innovative products and core technologies, today announced that they have entered into a real estate purchase and sale agreement in which Renesas will acquire the land, buildings and associated facilities of Sharp’s Kameyama Plant No. 2.</p>
-<p>The post <a href="https://www.semiconductor-digest.com/renesas-announces-fab-purchase-agreement-for-power-semiconductors-for-data-centers/">Renesas Announces Fab Purchase Agreement for Power Semiconductors for Data Centers</a> appeared first on <a href="https://www.semiconductor-digest.com">Semiconductor Digest</a>.</p>
 
 ---
 
