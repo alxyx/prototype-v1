@@ -1,8 +1,16 @@
 # 🌏 Wide Bandgap Semiconductor Updates - APAC Region (Page 1/12)
 
-_Last updated: 2026-12-17 01:29 UTC_
+_Last updated: 2026-12-17 13:14 UTC_
 
 [Next Page ⏩](WBG_APAC_page_2.md)
+
+---
+
+## [MIPI Alliance Forms Group to Explore Standardized Die-to-Die Interfaces](https://www.eetasia.com/mipi-alliance-forms-group-to-explore-standardized-die-to-die-interfaces/)
+**Published:** Thu, 17 Dec 2026 02:26:39 +0000
+
+<p>The group will assess connectivity requirements for multi-die architectures and identify gaps in existing semiconductor interface standards.</p>
+<p>The post <a href="https://www.eetasia.com/mipi-alliance-forms-group-to-explore-standardized-die-to-die-interfaces/">MIPI Alliance Forms Group to Explore Standardized Die-to-Die Interfaces</a> appeared first on <a href="https://www.eetasia.com">EE Times Asia</a>.</p>
 
 ---
 
@@ -11,30 +19,6 @@ _Last updated: 2026-12-17 01:29 UTC_
 
 <p>The acquisition will give Renesas 300mm wafer manufacturing capacity for power semiconductors, targeting AI data centers and other markets.</p>
 <p>The post <a href="https://www.eetasia.com/renesas-to-acquire-sharps-kameyama-plant-to-expand-power-chip-production/">Renesas to Acquire Sharp&#8217;s Kameyama Plant to Expand Power Chip Production</a> appeared first on <a href="https://www.eetasia.com">EE Times Asia</a>.</p>
-
----
-
-## [ASI Powering Implantable Medical Devices with Ultra-low-power ASICs](https://www.eetasia.com/asi-powering-implantable-medical-devices-with-ultra-low-power-asics/)
-**Published:** Tue, 15 Dec 2026 23:18:30 +0000
-
-<p>ASI develops ultra-low-power mixed-signal ASICs for implantable devices that must operate reliably for decades.</p>
-<p>The post <a href="https://www.eetasia.com/asi-powering-implantable-medical-devices-with-ultra-low-power-asics/">ASI Powering Implantable Medical Devices with Ultra-low-power ASICs</a> appeared first on <a href="https://www.eetasia.com">EE Times Asia</a>.</p>
-
----
-
-## [Enabling AI and HPC Manufacturing in the APAC Region—Precision Across the Interconnect Stack](https://www.eetasia.com/enabling-ai-and-hpc-manufacturing-in-the-apac-region-precision-across-the-interconnect-stack/)
-**Published:** Tue, 15 Dec 2026 03:23:20 +0000
-
-<p>MKS integrates materials, laser, plating and vacuum technologies to address precision, yield and reliability challenges across AI semiconductor manufacturing.</p>
-<p>The post <a href="https://www.eetasia.com/enabling-ai-and-hpc-manufacturing-in-the-apac-region-precision-across-the-interconnect-stack/">Enabling AI and HPC Manufacturing in the APAC Region—Precision Across the Interconnect Stack</a> appeared first on <a href="https://www.eetasia.com">EE Times Asia</a>.</p>
-
----
-
-## [Nordic Semiconductor’s nRF54LM20B Wins CES 2027 Innovation Award Recognition](https://www.eetasia.com/nordic-semiconductors-nrf54lm20b-wins-ces-2027-innovation-award-recognition/)
-**Published:** Tue, 15 Dec 2026 02:31:38 +0000
-
-<p>The wireless SoC integrates an NPU for on-device machine learning in battery-powered wearables, sensors and connected devices.</p>
-<p>The post <a href="https://www.eetasia.com/nordic-semiconductors-nrf54lm20b-wins-ces-2027-innovation-award-recognition/">Nordic Semiconductor&#8217;s nRF54LM20B Wins CES 2027 Innovation Award Recognition</a> appeared first on <a href="https://www.eetasia.com">EE Times Asia</a>.</p>
 
 ---
 
@@ -83,6 +67,22 @@ _Last updated: 2026-12-17 01:29 UTC_
 
 <p>Lam Research Corp. today announced that it is collaborating with Arizona State University to support new curricula and immersive learning experiences to help prepare aspiring engineers for careers in semiconductor manufacturing.</p>
 <p>The post <a href="https://www.semiconductor-digest.com/lam-research-teams-up-with-arizona-state-university-to-prepare-future-semiconductor-engineers-for-the-ai-era/">Lam Research Teams Up with Arizona State University to Prepare Future Semiconductor Engineers for the AI Era</a> appeared first on <a href="https://www.semiconductor-digest.com">Semiconductor Digest</a>.</p>
+
+---
+
+## [Renesas Announces Fab Purchase Agreement for Power Semiconductors for Data Centers](https://www.semiconductor-digest.com/renesas-announces-fab-purchase-agreement-for-power-semiconductors-for-data-centers/?utm_source=rss&utm_medium=rss&utm_campaign=renesas-announces-fab-purchase-agreement-for-power-semiconductors-for-data-centers)
+**Published:** Tue, 15 Dec 2026 19:24:11 +0000
+
+<p>Renesas Electronics Corporation, a supplier of advanced semiconductor solutions, and Sharp Corporation, a worldwide developer of innovative products and core technologies, today announced that they have entered into a real estate purchase and sale agreement in which Renesas will acquire the land, buildings and associated facilities of Sharp’s Kameyama Plant No. 2.</p>
+<p>The post <a href="https://www.semiconductor-digest.com/renesas-announces-fab-purchase-agreement-for-power-semiconductors-for-data-centers/">Renesas Announces Fab Purchase Agreement for Power Semiconductors for Data Centers</a> appeared first on <a href="https://www.semiconductor-digest.com">Semiconductor Digest</a>.</p>
+
+---
+
+## [Connection Integrity in Semiconductor Gas and Fluid Delivery Systems](https://www.semiconductor-digest.com/connection-integrity-in-semiconductor-gas-and-fluid-delivery-systems/?utm_source=rss&utm_medium=rss&utm_campaign=connection-integrity-in-semiconductor-gas-and-fluid-delivery-systems)
+**Published:** Tue, 15 Dec 2026 14:05:40 +0000
+
+<p>As device geometries approach 2 nm, choosing how to join gas and fluid lines has become a system-level reliability decision rather than a simple mechanical one. </p>
+<p>The post <a href="https://www.semiconductor-digest.com/connection-integrity-in-semiconductor-gas-and-fluid-delivery-systems/">Connection Integrity in Semiconductor Gas and Fluid Delivery Systems</a> appeared first on <a href="https://www.semiconductor-digest.com">Semiconductor Digest</a>.</p>
 
 ---
 
