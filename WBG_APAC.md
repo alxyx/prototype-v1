@@ -1,6 +1,6 @@
-# 🌏 Wide Bandgap Semiconductor Updates - APAC Region (Page 1/12)
+# 🌏 Wide Bandgap Semiconductor Updates - APAC Region (Page 1/13)
 
-_Last updated: 2026-12-18 02:04 UTC_
+_Last updated: 2026-12-18 16:39 UTC_
 
 [Next Page ⏩](WBG_APAC_page_2.md)
 
@@ -11,14 +11,6 @@ _Last updated: 2026-12-18 02:04 UTC_
 
 <p>The group will assess connectivity requirements for multi-die architectures and identify gaps in existing semiconductor interface standards.</p>
 <p>The post <a href="https://www.eetasia.com/mipi-alliance-forms-group-to-explore-standardized-die-to-die-interfaces/">MIPI Alliance Forms Group to Explore Standardized Die-to-Die Interfaces</a> appeared first on <a href="https://www.eetasia.com">EE Times Asia</a>.</p>
-
----
-
-## [Renesas to Acquire Sharp’s Kameyama Plant to Expand Power Chip Production](https://www.eetasia.com/renesas-to-acquire-sharps-kameyama-plant-to-expand-power-chip-production/)
-**Published:** Wed, 16 Dec 2026 03:13:47 +0000
-
-<p>The acquisition will give Renesas 300mm wafer manufacturing capacity for power semiconductors, targeting AI data centers and other markets.</p>
-<p>The post <a href="https://www.eetasia.com/renesas-to-acquire-sharps-kameyama-plant-to-expand-power-chip-production/">Renesas to Acquire Sharp&#8217;s Kameyama Plant to Expand Power Chip Production</a> appeared first on <a href="https://www.eetasia.com">EE Times Asia</a>.</p>
 
 ---
 
@@ -83,6 +75,14 @@ _Last updated: 2026-12-18 02:04 UTC_
 
 <p>An ASML high NA scanner has been installed in the new NanoFab Reflection cleanroom at NY Creates’ Albany NanoTech Complex.</p>
 <p>The post <a href="https://www.semiconductor-digest.com/high-na-euv-arrives-in-albany-the-ecosystem-behind-2-nm-and-beyond/">High NA EUV Arrives in Albany: The Ecosystem Behind 2 nm and Beyond</a> appeared first on <a href="https://www.semiconductor-digest.com">Semiconductor Digest</a>.</p>
+
+---
+
+## [CEA-Leti Presents First CMOS-Compatible Hybrid Bonding Of Active GaN RF Transistors onto a 300 mm Silicon Wafer](https://www.semiconductor-digest.com/cea-leti-presents-first-cmos-compatible-hybrid-bonding-of-active-gan-rf-transistors-onto-a-300-mm-silicon-wafer/?utm_source=rss&utm_medium=rss&utm_campaign=cea-leti-presents-first-cmos-compatible-hybrid-bonding-of-active-gan-rf-transistors-onto-a-300-mm-silicon-wafer)
+**Published:** Tue, 15 Dec 2026 19:33:14 +0000
+
+<p>IEDM paper reports amplifier output of 4.69 W/mm at 28 GHz and interconnects about 12 times smaller than copper pillars.</p>
+<p>The post <a href="https://www.semiconductor-digest.com/cea-leti-presents-first-cmos-compatible-hybrid-bonding-of-active-gan-rf-transistors-onto-a-300-mm-silicon-wafer/">CEA-Leti Presents First CMOS-Compatible Hybrid Bonding Of Active GaN RF Transistors onto a 300 mm Silicon Wafer</a> appeared first on <a href="https://www.semiconductor-digest.com">Semiconductor Digest</a>.</p>
 
 ---
 
