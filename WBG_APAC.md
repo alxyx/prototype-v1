@@ -1,6 +1,6 @@
 # 🌏 Wide Bandgap Semiconductor Updates - APAC Region (Page 1/12)
 
-_Last updated: 2026-12-17 13:14 UTC_
+_Last updated: 2026-12-18 02:04 UTC_
 
 [Next Page ⏩](WBG_APAC_page_2.md)
 
@@ -19,6 +19,38 @@ _Last updated: 2026-12-17 13:14 UTC_
 
 <p>The acquisition will give Renesas 300mm wafer manufacturing capacity for power semiconductors, targeting AI data centers and other markets.</p>
 <p>The post <a href="https://www.eetasia.com/renesas-to-acquire-sharps-kameyama-plant-to-expand-power-chip-production/">Renesas to Acquire Sharp&#8217;s Kameyama Plant to Expand Power Chip Production</a> appeared first on <a href="https://www.eetasia.com">EE Times Asia</a>.</p>
+
+---
+
+## [Micron Announces $25 Billion Advanced HBM Packaging Facility in New York](https://www.semiconductor-digest.com/micron-announces-25-billion-advanced-hbm-packaging-facility-in-new-york/?utm_source=rss&utm_medium=rss&utm_campaign=micron-announces-25-billion-advanced-hbm-packaging-facility-in-new-york)
+**Published:** Thu, 17 Dec 2026 18:44:22 +0000
+
+<p>Micron Technology, Inc. (Nasdaq: MU) today announced plans to invest $25 billion in Marcy, New York, to build its first U.S. advanced packaging site for future high-bandwidth memory (HBM) products.  </p>
+<p>The post <a href="https://www.semiconductor-digest.com/micron-announces-25-billion-advanced-hbm-packaging-facility-in-new-york/">Micron Announces $25 Billion Advanced HBM Packaging Facility in New York</a> appeared first on <a href="https://www.semiconductor-digest.com">Semiconductor Digest</a>.</p>
+
+---
+
+## [yieldWerx Launches Analytics Platform for Multi-Die Semiconductor Manufacturing](https://www.semiconductor-digest.com/yieldwerx-launches-analytics-platform-for-multi-die-semiconductor-manufacturing/?utm_source=rss&utm_medium=rss&utm_campaign=yieldwerx-launches-analytics-platform-for-multi-die-semiconductor-manufacturing)
+**Published:** Thu, 17 Dec 2026 18:40:48 +0000
+
+<p>AI-assisted platform addresses growing complexity across advanced packaging, photonics, MicroLED, and quantum technologies.</p>
+<p>The post <a href="https://www.semiconductor-digest.com/yieldwerx-launches-analytics-platform-for-multi-die-semiconductor-manufacturing/">yieldWerx Launches Analytics Platform for Multi-Die Semiconductor Manufacturing</a> appeared first on <a href="https://www.semiconductor-digest.com">Semiconductor Digest</a>.</p>
+
+---
+
+## [NoMIS Power to Advance 6.5 kV SiC Manufacturing Through PowerAmerica Project](https://www.semiconductor-digest.com/nomis-power-to-advance-6-5-kv-sic-manufacturing-through-poweramerica-project/?utm_source=rss&utm_medium=rss&utm_campaign=nomis-power-to-advance-6-5-kv-sic-manufacturing-through-poweramerica-project)
+**Published:** Thu, 17 Dec 2026 18:27:56 +0000
+
+<p>NoMIS Power Corporation today announced an award from PowerAmerica, a U.S. Department of Energy Manufacturing USA Institute, to bring 6.5 kV SiC MOSFETs and Junction Barrier Schottky FETs (JBSFETs) to manufacturing readiness.</p>
+<p>The post <a href="https://www.semiconductor-digest.com/nomis-power-to-advance-6-5-kv-sic-manufacturing-through-poweramerica-project/">NoMIS Power to Advance 6.5 kV SiC Manufacturing Through PowerAmerica Project</a> appeared first on <a href="https://www.semiconductor-digest.com">Semiconductor Digest</a>.</p>
+
+---
+
+## [STMicroelectronics Expands Optical Interconnect Manufacturing with InP Laser Technology](https://www.semiconductor-digest.com/stmicroelectronics-expands-optical-interconnect-manufacturing-with-inp-laser-technology/?utm_source=rss&utm_medium=rss&utm_campaign=stmicroelectronics-expands-optical-interconnect-manufacturing-with-inp-laser-technology)
+**Published:** Thu, 17 Dec 2026 18:17:48 +0000
+
+<p>STMicroelectronics acquires laser capabilities from Almae and unveils ST Lumiere, the industry’s most comprehensive semiconductor technology platform, to tackle the AI infrastructure connectivity bottleneck.</p>
+<p>The post <a href="https://www.semiconductor-digest.com/stmicroelectronics-expands-optical-interconnect-manufacturing-with-inp-laser-technology/">STMicroelectronics Expands Optical Interconnect Manufacturing with InP Laser Technology</a> appeared first on <a href="https://www.semiconductor-digest.com">Semiconductor Digest</a>.</p>
 
 ---
 
@@ -51,38 +83,6 @@ _Last updated: 2026-12-17 13:14 UTC_
 
 <p>An ASML high NA scanner has been installed in the new NanoFab Reflection cleanroom at NY Creates’ Albany NanoTech Complex.</p>
 <p>The post <a href="https://www.semiconductor-digest.com/high-na-euv-arrives-in-albany-the-ecosystem-behind-2-nm-and-beyond/">High NA EUV Arrives in Albany: The Ecosystem Behind 2 nm and Beyond</a> appeared first on <a href="https://www.semiconductor-digest.com">Semiconductor Digest</a>.</p>
-
----
-
-## [CEA-Leti Presents First CMOS-Compatible Hybrid Bonding Of Active GaN RF Transistors onto a 300 mm Silicon Wafer](https://www.semiconductor-digest.com/cea-leti-presents-first-cmos-compatible-hybrid-bonding-of-active-gan-rf-transistors-onto-a-300-mm-silicon-wafer/?utm_source=rss&utm_medium=rss&utm_campaign=cea-leti-presents-first-cmos-compatible-hybrid-bonding-of-active-gan-rf-transistors-onto-a-300-mm-silicon-wafer)
-**Published:** Tue, 15 Dec 2026 19:33:14 +0000
-
-<p>IEDM paper reports amplifier output of 4.69 W/mm at 28 GHz and interconnects about 12 times smaller than copper pillars.</p>
-<p>The post <a href="https://www.semiconductor-digest.com/cea-leti-presents-first-cmos-compatible-hybrid-bonding-of-active-gan-rf-transistors-onto-a-300-mm-silicon-wafer/">CEA-Leti Presents First CMOS-Compatible Hybrid Bonding Of Active GaN RF Transistors onto a 300 mm Silicon Wafer</a> appeared first on <a href="https://www.semiconductor-digest.com">Semiconductor Digest</a>.</p>
-
----
-
-## [Lam Research Teams Up with Arizona State University to Prepare Future Semiconductor Engineers for the AI Era](https://www.semiconductor-digest.com/lam-research-teams-up-with-arizona-state-university-to-prepare-future-semiconductor-engineers-for-the-ai-era/?utm_source=rss&utm_medium=rss&utm_campaign=lam-research-teams-up-with-arizona-state-university-to-prepare-future-semiconductor-engineers-for-the-ai-era)
-**Published:** Tue, 15 Dec 2026 19:27:14 +0000
-
-<p>Lam Research Corp. today announced that it is collaborating with Arizona State University to support new curricula and immersive learning experiences to help prepare aspiring engineers for careers in semiconductor manufacturing.</p>
-<p>The post <a href="https://www.semiconductor-digest.com/lam-research-teams-up-with-arizona-state-university-to-prepare-future-semiconductor-engineers-for-the-ai-era/">Lam Research Teams Up with Arizona State University to Prepare Future Semiconductor Engineers for the AI Era</a> appeared first on <a href="https://www.semiconductor-digest.com">Semiconductor Digest</a>.</p>
-
----
-
-## [Renesas Announces Fab Purchase Agreement for Power Semiconductors for Data Centers](https://www.semiconductor-digest.com/renesas-announces-fab-purchase-agreement-for-power-semiconductors-for-data-centers/?utm_source=rss&utm_medium=rss&utm_campaign=renesas-announces-fab-purchase-agreement-for-power-semiconductors-for-data-centers)
-**Published:** Tue, 15 Dec 2026 19:24:11 +0000
-
-<p>Renesas Electronics Corporation, a supplier of advanced semiconductor solutions, and Sharp Corporation, a worldwide developer of innovative products and core technologies, today announced that they have entered into a real estate purchase and sale agreement in which Renesas will acquire the land, buildings and associated facilities of Sharp’s Kameyama Plant No. 2.</p>
-<p>The post <a href="https://www.semiconductor-digest.com/renesas-announces-fab-purchase-agreement-for-power-semiconductors-for-data-centers/">Renesas Announces Fab Purchase Agreement for Power Semiconductors for Data Centers</a> appeared first on <a href="https://www.semiconductor-digest.com">Semiconductor Digest</a>.</p>
-
----
-
-## [Connection Integrity in Semiconductor Gas and Fluid Delivery Systems](https://www.semiconductor-digest.com/connection-integrity-in-semiconductor-gas-and-fluid-delivery-systems/?utm_source=rss&utm_medium=rss&utm_campaign=connection-integrity-in-semiconductor-gas-and-fluid-delivery-systems)
-**Published:** Tue, 15 Dec 2026 14:05:40 +0000
-
-<p>As device geometries approach 2 nm, choosing how to join gas and fluid lines has become a system-level reliability decision rather than a simple mechanical one. </p>
-<p>The post <a href="https://www.semiconductor-digest.com/connection-integrity-in-semiconductor-gas-and-fluid-delivery-systems/">Connection Integrity in Semiconductor Gas and Fluid Delivery Systems</a> appeared first on <a href="https://www.semiconductor-digest.com">Semiconductor Digest</a>.</p>
 
 ---
 
