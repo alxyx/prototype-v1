@@ -1,6 +1,6 @@
 # 🌏 Wide Bandgap Semiconductor Updates - APAC Region (Page 1/13)
 
-_Last updated: 2026-12-18 16:39 UTC_
+_Last updated: 2026-12-19 00:18 UTC_
 
 [Next Page ⏩](WBG_APAC_page_2.md)
 
@@ -11,6 +11,30 @@ _Last updated: 2026-12-18 16:39 UTC_
 
 <p>The group will assess connectivity requirements for multi-die architectures and identify gaps in existing semiconductor interface standards.</p>
 <p>The post <a href="https://www.eetasia.com/mipi-alliance-forms-group-to-explore-standardized-die-to-die-interfaces/">MIPI Alliance Forms Group to Explore Standardized Die-to-Die Interfaces</a> appeared first on <a href="https://www.eetasia.com">EE Times Asia</a>.</p>
+
+---
+
+## [CEA-Leti Demonstrates Hybrid Bonding of GaN RF Transistors on 300mm Wafers](https://www.semiconductor-digest.com/cea-leti-demonstrates-hybrid-bonding-of-gan-rf-transistors-on-300-mm-wafers/?utm_source=rss&utm_medium=rss&utm_campaign=cea-leti-demonstrates-hybrid-bonding-of-gan-rf-transistors-on-300-mm-wafers)
+**Published:** Fri, 18 Dec 2026 17:38:29 +0000
+
+<p>CEA-Leti has demonstrated the first known CMOS-compatible hybrid bonding of active gallium-nitride (GaN) radio-frequency (RF) transistors onto a 300mm silicon wafer.</p>
+<p>The post <a href="https://www.semiconductor-digest.com/cea-leti-demonstrates-hybrid-bonding-of-gan-rf-transistors-on-300-mm-wafers/">CEA-Leti Demonstrates Hybrid Bonding of GaN RF Transistors on 300mm Wafers</a> appeared first on <a href="https://www.semiconductor-digest.com">Semiconductor Digest</a>.</p>
+
+---
+
+## [Imec Demonstrates High-Voltage FinFET Technology for 3D NAND Flash](https://www.semiconductor-digest.com/imec-demonstrates-high-voltage-finfet-technology-for-3d-nand-flash/?utm_source=rss&utm_medium=rss&utm_campaign=imec-demonstrates-high-voltage-finfet-technology-for-3d-nand-flash)
+**Published:** Fri, 18 Dec 2026 17:31:50 +0000
+
+<p>World-first demonstration of FinFET devices achieving >30V off-state breakdown voltage; backend compatible, vertically stacked IGZO devices emerge as a promising future alternative.</p>
+<p>The post <a href="https://www.semiconductor-digest.com/imec-demonstrates-high-voltage-finfet-technology-for-3d-nand-flash/">Imec Demonstrates High-Voltage FinFET Technology for 3D NAND Flash</a> appeared first on <a href="https://www.semiconductor-digest.com">Semiconductor Digest</a>.</p>
+
+---
+
+## [Siemens and GlobalFoundries Advance Production-Ready eMRAM Testing](https://www.semiconductor-digest.com/siemens-and-globalfoundries-advance-production-ready-emram-testing/?utm_source=rss&utm_medium=rss&utm_campaign=siemens-and-globalfoundries-advance-production-ready-emram-testing)
+**Published:** Fri, 18 Dec 2026 17:26:04 +0000
+
+<p>Siemens today announced its collaboration with GlobalFoundries (GF) to advance production-ready test and repair for GF’s embedded magneto resistive random-access memory (eMRAM) in volume production today.</p>
+<p>The post <a href="https://www.semiconductor-digest.com/siemens-and-globalfoundries-advance-production-ready-emram-testing/">Siemens and GlobalFoundries Advance Production-Ready eMRAM Testing</a> appeared first on <a href="https://www.semiconductor-digest.com">Semiconductor Digest</a>.</p>
 
 ---
 
@@ -59,30 +83,6 @@ _Last updated: 2026-12-18 16:39 UTC_
 
 <p>The two companies will collaborate on memory for Apple cellular modems to be built in Micron’s Virginia fab.</p>
 <p>The post <a href="https://www.semiconductor-digest.com/micron-and-apple-expand-partnership-with-american-made-memory/">Micron and Apple Expand Partnership with American-made Memory</a> appeared first on <a href="https://www.semiconductor-digest.com">Semiconductor Digest</a>.</p>
-
----
-
-## [The New Bottleneck Stack: How Materials, Substrates, Test and Capacity Now Control AI Supply](https://www.semiconductor-digest.com/the-new-bottleneck-stack-how-materials-substrates-test-and-capacity-now-control-ai-supply/?utm_source=rss&utm_medium=rss&utm_campaign=the-new-bottleneck-stack-how-materials-substrates-test-and-capacity-now-control-ai-supply)
-**Published:** Wed, 16 Dec 2026 14:05:36 +0000
-
-<p>According to Yole Group, the advanced packaging market was worth $55 billion in 2025 and is expected to double to $109 billion by 2031, when it should account for the majority of semiconductor packaging revenue</p>
-<p>The post <a href="https://www.semiconductor-digest.com/the-new-bottleneck-stack-how-materials-substrates-test-and-capacity-now-control-ai-supply/">The New Bottleneck Stack: How Materials, Substrates, Test and Capacity Now Control AI Supply</a> appeared first on <a href="https://www.semiconductor-digest.com">Semiconductor Digest</a>.</p>
-
----
-
-## [High NA EUV Arrives in Albany: The Ecosystem Behind 2 nm and Beyond](https://www.semiconductor-digest.com/high-na-euv-arrives-in-albany-the-ecosystem-behind-2-nm-and-beyond/?utm_source=rss&utm_medium=rss&utm_campaign=high-na-euv-arrives-in-albany-the-ecosystem-behind-2-nm-and-beyond)
-**Published:** Wed, 16 Dec 2026 14:05:35 +0000
-
-<p>An ASML high NA scanner has been installed in the new NanoFab Reflection cleanroom at NY Creates’ Albany NanoTech Complex.</p>
-<p>The post <a href="https://www.semiconductor-digest.com/high-na-euv-arrives-in-albany-the-ecosystem-behind-2-nm-and-beyond/">High NA EUV Arrives in Albany: The Ecosystem Behind 2 nm and Beyond</a> appeared first on <a href="https://www.semiconductor-digest.com">Semiconductor Digest</a>.</p>
-
----
-
-## [CEA-Leti Presents First CMOS-Compatible Hybrid Bonding Of Active GaN RF Transistors onto a 300 mm Silicon Wafer](https://www.semiconductor-digest.com/cea-leti-presents-first-cmos-compatible-hybrid-bonding-of-active-gan-rf-transistors-onto-a-300-mm-silicon-wafer/?utm_source=rss&utm_medium=rss&utm_campaign=cea-leti-presents-first-cmos-compatible-hybrid-bonding-of-active-gan-rf-transistors-onto-a-300-mm-silicon-wafer)
-**Published:** Tue, 15 Dec 2026 19:33:14 +0000
-
-<p>IEDM paper reports amplifier output of 4.69 W/mm at 28 GHz and interconnects about 12 times smaller than copper pillars.</p>
-<p>The post <a href="https://www.semiconductor-digest.com/cea-leti-presents-first-cmos-compatible-hybrid-bonding-of-active-gan-rf-transistors-onto-a-300-mm-silicon-wafer/">CEA-Leti Presents First CMOS-Compatible Hybrid Bonding Of Active GaN RF Transistors onto a 300 mm Silicon Wafer</a> appeared first on <a href="https://www.semiconductor-digest.com">Semiconductor Digest</a>.</p>
 
 ---
 
