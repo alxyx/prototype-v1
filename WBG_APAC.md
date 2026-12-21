@@ -1,16 +1,16 @@
-# 🌏 Wide Bandgap Semiconductor Updates - APAC Region (Page 1/13)
+# 🌏 Wide Bandgap Semiconductor Updates - APAC Region (Page 1/12)
 
-_Last updated: 2026-12-20 19:51 UTC_
+_Last updated: 2026-12-21 07:01 UTC_
 
 [Next Page ⏩](WBG_APAC_page_2.md)
 
 ---
 
-## [MIPI Alliance Forms Group to Explore Standardized Die-to-Die Interfaces](https://www.eetasia.com/mipi-alliance-forms-group-to-explore-standardized-die-to-die-interfaces/)
-**Published:** Thu, 17 Dec 2026 02:26:39 +0000
+## [Synopsys to Demo AI Simulation and Automotive Engineering Solutions at CES 2027](https://www.eetasia.com/synopsys-to-demo-ai-simulation-and-automotive-engineering-solutions-at-ces-2027/)
+**Published:** Sun, 20 Dec 2026 23:39:23 +0000
 
-<p>The group will assess connectivity requirements for multi-die architectures and identify gaps in existing semiconductor interface standards.</p>
-<p>The post <a href="https://www.eetasia.com/mipi-alliance-forms-group-to-explore-standardized-die-to-die-interfaces/">MIPI Alliance Forms Group to Explore Standardized Die-to-Die Interfaces</a> appeared first on <a href="https://www.eetasia.com">EE Times Asia</a>.</p>
+<p>The demonstrations will cover vehicle simulation, digital twins, physical AI and collaborations with automotive and semiconductor technology partners.</p>
+<p>The post <a href="https://www.eetasia.com/synopsys-to-demo-ai-simulation-and-automotive-engineering-solutions-at-ces-2027/">Synopsys to Demo AI Simulation and Automotive Engineering Solutions at CES 2027</a> appeared first on <a href="https://www.eetasia.com">EE Times Asia</a>.</p>
 
 ---
 
