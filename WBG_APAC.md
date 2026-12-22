@@ -1,8 +1,40 @@
 # 🌏 Wide Bandgap Semiconductor Updates - APAC Region (Page 1/12)
 
-_Last updated: 2026-12-22 12:22 UTC_
+_Last updated: 2026-12-22 19:34 UTC_
 
 [Next Page ⏩](WBG_APAC_page_2.md)
+
+---
+
+## [SIA Releases Statement on Congressional Passage of Semiconductor Export Control Legislation](https://www.semiconductor-digest.com/sia-releases-statement-on-congressional-passage-of-semiconductor-export-control-legislation/?utm_source=rss&utm_medium=rss&utm_campaign=sia-releases-statement-on-congressional-passage-of-semiconductor-export-control-legislation)
+**Published:** Tue, 22 Dec 2026 18:40:09 +0000
+
+<p>The Semiconductor Industry Association (SIA) today issued the following statement from President and CEO Michael Robbins regarding congressional passage of several export control measures, including the Chip Security Act.</p>
+<p>The post <a href="https://www.semiconductor-digest.com/sia-releases-statement-on-congressional-passage-of-semiconductor-export-control-legislation/">SIA Releases Statement on Congressional Passage of Semiconductor Export Control Legislation</a> appeared first on <a href="https://www.semiconductor-digest.com">Semiconductor Digest</a>.</p>
+
+---
+
+## [Gigaphoton Enhances Laser Data Delivery Capabilities of Fabscape](https://www.semiconductor-digest.com/gigaphoton-enhances-laser-data-delivery-capabilities-of-fabscape/?utm_source=rss&utm_medium=rss&utm_campaign=gigaphoton-enhances-laser-data-delivery-capabilities-of-fabscape)
+**Published:** Tue, 22 Dec 2026 18:31:34 +0000
+
+<p>Gigaphoton Inc., a manufacturer of lightsources for semiconductor lithography, announced that it has enhanced the laser data delivery capabilities of Fabscape, a software platform for collecting, monitoring, and analyzing laser operational data.</p>
+<p>The post <a href="https://www.semiconductor-digest.com/gigaphoton-enhances-laser-data-delivery-capabilities-of-fabscape/">Gigaphoton Enhances Laser Data Delivery Capabilities of Fabscape</a> appeared first on <a href="https://www.semiconductor-digest.com">Semiconductor Digest</a>.</p>
+
+---
+
+## [Toray and AEMC Establish Semiconductor Materials Joint Venture](https://www.semiconductor-digest.com/toray-and-aemc-establish-semiconductor-materials-joint-venture/?utm_source=rss&utm_medium=rss&utm_campaign=toray-and-aemc-establish-semiconductor-materials-joint-venture)
+**Published:** Tue, 22 Dec 2026 18:25:45 +0000
+
+<p>Toray Industries, Inc., announced today that it has reached an agreement with Advanced Echem Materials Company Ltd. (AEMC) to establish TORAY AEMC Co., Ltd.</p>
+<p>The post <a href="https://www.semiconductor-digest.com/toray-and-aemc-establish-semiconductor-materials-joint-venture/">Toray and AEMC Establish Semiconductor Materials Joint Venture</a> appeared first on <a href="https://www.semiconductor-digest.com">Semiconductor Digest</a>.</p>
+
+---
+
+## [Amkor Opens Advanced Semiconductor Test Facility in South Korea](https://www.semiconductor-digest.com/amkor-opens-advanced-semiconductor-test-facility-in-south-korea/?utm_source=rss&utm_medium=rss&utm_campaign=amkor-opens-advanced-semiconductor-test-facility-in-south-korea)
+**Published:** Tue, 22 Dec 2026 18:23:09 +0000
+
+<p>Amkor Technology celebrated the grand opening of its new advanced semiconductor test facility at its K5 campus in Songdo, Incheon, South Korea, on December 18, 2026.</p>
+<p>The post <a href="https://www.semiconductor-digest.com/amkor-opens-advanced-semiconductor-test-facility-in-south-korea/">Amkor Opens Advanced Semiconductor Test Facility in South Korea</a> appeared first on <a href="https://www.semiconductor-digest.com">Semiconductor Digest</a>.</p>
 
 ---
 
@@ -51,38 +83,6 @@ _Last updated: 2026-12-22 12:22 UTC_
 
 <p>World-first demonstration of FinFET devices achieving >30V off-state breakdown voltage; backend compatible, vertically stacked IGZO devices emerge as a promising future alternative.</p>
 <p>The post <a href="https://www.semiconductor-digest.com/imec-demonstrates-high-voltage-finfet-technology-for-3d-nand-flash/">Imec Demonstrates High-Voltage FinFET Technology for 3D NAND Flash</a> appeared first on <a href="https://www.semiconductor-digest.com">Semiconductor Digest</a>.</p>
-
----
-
-## [Siemens and GlobalFoundries Advance Production-Ready eMRAM Testing](https://www.semiconductor-digest.com/siemens-and-globalfoundries-advance-production-ready-emram-testing/?utm_source=rss&utm_medium=rss&utm_campaign=siemens-and-globalfoundries-advance-production-ready-emram-testing)
-**Published:** Fri, 18 Dec 2026 17:26:04 +0000
-
-<p>Siemens today announced its collaboration with GlobalFoundries (GF) to advance production-ready test and repair for GF’s embedded magneto resistive random-access memory (eMRAM) in volume production today.</p>
-<p>The post <a href="https://www.semiconductor-digest.com/siemens-and-globalfoundries-advance-production-ready-emram-testing/">Siemens and GlobalFoundries Advance Production-Ready eMRAM Testing</a> appeared first on <a href="https://www.semiconductor-digest.com">Semiconductor Digest</a>.</p>
-
----
-
-## [Micron Announces $25 Billion Advanced HBM Packaging Facility in New York](https://www.semiconductor-digest.com/micron-announces-25-billion-advanced-hbm-packaging-facility-in-new-york/?utm_source=rss&utm_medium=rss&utm_campaign=micron-announces-25-billion-advanced-hbm-packaging-facility-in-new-york)
-**Published:** Thu, 17 Dec 2026 18:44:22 +0000
-
-<p>Micron Technology, Inc. (Nasdaq: MU) today announced plans to invest $25 billion in Marcy, New York, to build its first U.S. advanced packaging site for future high-bandwidth memory (HBM) products.  </p>
-<p>The post <a href="https://www.semiconductor-digest.com/micron-announces-25-billion-advanced-hbm-packaging-facility-in-new-york/">Micron Announces $25 Billion Advanced HBM Packaging Facility in New York</a> appeared first on <a href="https://www.semiconductor-digest.com">Semiconductor Digest</a>.</p>
-
----
-
-## [yieldWerx Launches Analytics Platform for Multi-Die Semiconductor Manufacturing](https://www.semiconductor-digest.com/yieldwerx-launches-analytics-platform-for-multi-die-semiconductor-manufacturing/?utm_source=rss&utm_medium=rss&utm_campaign=yieldwerx-launches-analytics-platform-for-multi-die-semiconductor-manufacturing)
-**Published:** Thu, 17 Dec 2026 18:40:48 +0000
-
-<p>AI-assisted platform addresses growing complexity across advanced packaging, photonics, MicroLED, and quantum technologies.</p>
-<p>The post <a href="https://www.semiconductor-digest.com/yieldwerx-launches-analytics-platform-for-multi-die-semiconductor-manufacturing/">yieldWerx Launches Analytics Platform for Multi-Die Semiconductor Manufacturing</a> appeared first on <a href="https://www.semiconductor-digest.com">Semiconductor Digest</a>.</p>
-
----
-
-## [NoMIS Power to Advance 6.5 kV SiC Manufacturing Through PowerAmerica Project](https://www.semiconductor-digest.com/nomis-power-to-advance-6-5-kv-sic-manufacturing-through-poweramerica-project/?utm_source=rss&utm_medium=rss&utm_campaign=nomis-power-to-advance-6-5-kv-sic-manufacturing-through-poweramerica-project)
-**Published:** Thu, 17 Dec 2026 18:27:56 +0000
-
-<p>NoMIS Power Corporation today announced an award from PowerAmerica, a U.S. Department of Energy Manufacturing USA Institute, to bring 6.5 kV SiC MOSFETs and Junction Barrier Schottky FETs (JBSFETs) to manufacturing readiness.</p>
-<p>The post <a href="https://www.semiconductor-digest.com/nomis-power-to-advance-6-5-kv-sic-manufacturing-through-poweramerica-project/">NoMIS Power to Advance 6.5 kV SiC Manufacturing Through PowerAmerica Project</a> appeared first on <a href="https://www.semiconductor-digest.com">Semiconductor Digest</a>.</p>
 
 ---
 
