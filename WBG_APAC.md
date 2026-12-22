@@ -1,16 +1,40 @@
 # 🌏 Wide Bandgap Semiconductor Updates - APAC Region (Page 1/12)
 
-_Last updated: 2026-12-21 07:01 UTC_
+_Last updated: 2026-12-22 12:22 UTC_
 
 [Next Page ⏩](WBG_APAC_page_2.md)
 
 ---
 
-## [Synopsys to Demo AI Simulation and Automotive Engineering Solutions at CES 2027](https://www.eetasia.com/synopsys-to-demo-ai-simulation-and-automotive-engineering-solutions-at-ces-2027/)
-**Published:** Sun, 20 Dec 2026 23:39:23 +0000
+## [ZEISS Partners with Ignite Next to Support Semiconductor and Photonics Startups](https://www.semiconductor-digest.com/zeiss-partners-with-ignite-next-to-support-semiconductor-and-photonics-startups/?utm_source=rss&utm_medium=rss&utm_campaign=zeiss-partners-with-ignite-next-to-support-semiconductor-and-photonics-startups)
+**Published:** Mon, 21 Dec 2026 17:03:32 +0000
 
-<p>The demonstrations will cover vehicle simulation, digital twins, physical AI and collaborations with automotive and semiconductor technology partners.</p>
-<p>The post <a href="https://www.eetasia.com/synopsys-to-demo-ai-simulation-and-automotive-engineering-solutions-at-ces-2027/">Synopsys to Demo AI Simulation and Automotive Engineering Solutions at CES 2027</a> appeared first on <a href="https://www.eetasia.com">EE Times Asia</a>.</p>
+<p>ZEISS Semiconductor Manufacturing Technology (SMT) signed a partnership agreement with Ignite Next, Startup Factory boOst’s European scale-up program for deep-tech innovation, in early November.</p>
+<p>The post <a href="https://www.semiconductor-digest.com/zeiss-partners-with-ignite-next-to-support-semiconductor-and-photonics-startups/">ZEISS Partners with Ignite Next to Support Semiconductor and Photonics Startups</a> appeared first on <a href="https://www.semiconductor-digest.com">Semiconductor Digest</a>.</p>
+
+---
+
+## [MemStera Raises €2.5M to Build Photonic Memory Technology](https://www.semiconductor-digest.com/memstera-raises-e2-5m-to-build-photonic-memory-technology/?utm_source=rss&utm_medium=rss&utm_campaign=memstera-raises-e2-5m-to-build-photonic-memory-technology)
+**Published:** Mon, 21 Dec 2026 16:55:34 +0000
+
+<p>MemStera, the Dutch deep tech company that is building the world’s first native photonic memory for AI infrastructure to run entirely on light, has announced €2.5 million in pre-seed funding.</p>
+<p>The post <a href="https://www.semiconductor-digest.com/memstera-raises-e2-5m-to-build-photonic-memory-technology/">MemStera Raises €2.5M to Build Photonic Memory Technology</a> appeared first on <a href="https://www.semiconductor-digest.com">Semiconductor Digest</a>.</p>
+
+---
+
+## [Thermo Fisher Scientific More than Doubles the Size of its Americas NanoPort](https://www.semiconductor-digest.com/thermo-fisher-scientific-more-than-doubles-the-size-of-its-americas-nanoport/?utm_source=rss&utm_medium=rss&utm_campaign=thermo-fisher-scientific-more-than-doubles-the-size-of-its-americas-nanoport)
+**Published:** Mon, 21 Dec 2026 16:49:37 +0000
+
+<p>Enhanced Oregon facility helps customers across materials science, life sciences and semiconductor sectors solve complex scientific and industry challenges.</p>
+<p>The post <a href="https://www.semiconductor-digest.com/thermo-fisher-scientific-more-than-doubles-the-size-of-its-americas-nanoport/">Thermo Fisher Scientific More than Doubles the Size of its Americas NanoPort</a> appeared first on <a href="https://www.semiconductor-digest.com">Semiconductor Digest</a>.</p>
+
+---
+
+## [Infineon and Resonac Expand Partnership for 200mm SiC Manufacturing](https://www.semiconductor-digest.com/infineon-and-resonac-expand-partnership-for-200mm-sic-manufacturing/?utm_source=rss&utm_medium=rss&utm_campaign=infineon-and-resonac-expand-partnership-for-200mm-sic-manufacturing)
+**Published:** Mon, 21 Dec 2026 16:33:28 +0000
+
+<p>Infineon Technologies AG and Resonac Corporation have signed a new multi-year supply agreement for 200-millimeter silicon carbide (SiC) epitaxial materials, further strengthening the companies’ long-term partnership.</p>
+<p>The post <a href="https://www.semiconductor-digest.com/infineon-and-resonac-expand-partnership-for-200mm-sic-manufacturing/">Infineon and Resonac Expand Partnership for 200mm SiC Manufacturing</a> appeared first on <a href="https://www.semiconductor-digest.com">Semiconductor Digest</a>.</p>
 
 ---
 
@@ -59,30 +83,6 @@ _Last updated: 2026-12-21 07:01 UTC_
 
 <p>NoMIS Power Corporation today announced an award from PowerAmerica, a U.S. Department of Energy Manufacturing USA Institute, to bring 6.5 kV SiC MOSFETs and Junction Barrier Schottky FETs (JBSFETs) to manufacturing readiness.</p>
 <p>The post <a href="https://www.semiconductor-digest.com/nomis-power-to-advance-6-5-kv-sic-manufacturing-through-poweramerica-project/">NoMIS Power to Advance 6.5 kV SiC Manufacturing Through PowerAmerica Project</a> appeared first on <a href="https://www.semiconductor-digest.com">Semiconductor Digest</a>.</p>
-
----
-
-## [STMicroelectronics Expands Optical Interconnect Manufacturing with InP Laser Technology](https://www.semiconductor-digest.com/stmicroelectronics-expands-optical-interconnect-manufacturing-with-inp-laser-technology/?utm_source=rss&utm_medium=rss&utm_campaign=stmicroelectronics-expands-optical-interconnect-manufacturing-with-inp-laser-technology)
-**Published:** Thu, 17 Dec 2026 18:17:48 +0000
-
-<p>STMicroelectronics acquires laser capabilities from Almae and unveils ST Lumiere, the industry’s most comprehensive semiconductor technology platform, to tackle the AI infrastructure connectivity bottleneck.</p>
-<p>The post <a href="https://www.semiconductor-digest.com/stmicroelectronics-expands-optical-interconnect-manufacturing-with-inp-laser-technology/">STMicroelectronics Expands Optical Interconnect Manufacturing with InP Laser Technology</a> appeared first on <a href="https://www.semiconductor-digest.com">Semiconductor Digest</a>.</p>
-
----
-
-## [UMC and Silicon Box Demonstrate Integrated Panel-Level Packaging Platform](https://www.semiconductor-digest.com/umc-and-silicon-box-demonstrate-integrated-panel-level-packaging-platform/?utm_source=rss&utm_medium=rss&utm_campaign=umc-and-silicon-box-demonstrate-integrated-panel-level-packaging-platform)
-**Published:** Wed, 16 Dec 2026 21:45:23 +0000
-
-<p>Partnership brings together fan-out panel-level packaging and silicon power and interconnect technologies for scalable 2.5D and 3D integration.</p>
-<p>The post <a href="https://www.semiconductor-digest.com/umc-and-silicon-box-demonstrate-integrated-panel-level-packaging-platform/">UMC and Silicon Box Demonstrate Integrated Panel-Level Packaging Platform</a> appeared first on <a href="https://www.semiconductor-digest.com">Semiconductor Digest</a>.</p>
-
----
-
-## [Micron and Apple Expand Partnership with American-made Memory](https://www.semiconductor-digest.com/micron-and-apple-expand-partnership-with-american-made-memory/?utm_source=rss&utm_medium=rss&utm_campaign=micron-and-apple-expand-partnership-with-american-made-memory)
-**Published:** Wed, 16 Dec 2026 21:39:54 +0000
-
-<p>The two companies will collaborate on memory for Apple cellular modems to be built in Micron’s Virginia fab.</p>
-<p>The post <a href="https://www.semiconductor-digest.com/micron-and-apple-expand-partnership-with-american-made-memory/">Micron and Apple Expand Partnership with American-made Memory</a> appeared first on <a href="https://www.semiconductor-digest.com">Semiconductor Digest</a>.</p>
 
 ---
 
