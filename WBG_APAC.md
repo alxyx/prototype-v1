@@ -1,8 +1,16 @@
 # 🌏 Wide Bandgap Semiconductor Updates - APAC Region (Page 1/12)
 
-_Last updated: 2026-12-22 19:34 UTC_
+_Last updated: 2026-12-23 12:58 UTC_
 
 [Next Page ⏩](WBG_APAC_page_2.md)
+
+---
+
+## [CUMI and Infineon Plan SiC Wafer Facility in India](https://www.eetasia.com/cumi-and-infineon-plan-sic-wafer-facility-in-india/)
+**Published:** Wed, 23 Dec 2026 02:01:26 +0000
+
+<p>Partnership will combine CUMI's materials expertise with Infineon's crystal growth and wafer processing technologies to develop local supply.</p>
+<p>The post <a href="https://www.eetasia.com/cumi-and-infineon-plan-sic-wafer-facility-in-india/">CUMI and Infineon Plan SiC Wafer Facility in India</a> appeared first on <a href="https://www.eetasia.com">EE Times Asia</a>.</p>
 
 ---
 
@@ -75,14 +83,6 @@ _Last updated: 2026-12-22 19:34 UTC_
 
 <p>CEA-Leti has demonstrated the first known CMOS-compatible hybrid bonding of active gallium-nitride (GaN) radio-frequency (RF) transistors onto a 300mm silicon wafer.</p>
 <p>The post <a href="https://www.semiconductor-digest.com/cea-leti-demonstrates-hybrid-bonding-of-gan-rf-transistors-on-300-mm-wafers/">CEA-Leti Demonstrates Hybrid Bonding of GaN RF Transistors on 300mm Wafers</a> appeared first on <a href="https://www.semiconductor-digest.com">Semiconductor Digest</a>.</p>
-
----
-
-## [Imec Demonstrates High-Voltage FinFET Technology for 3D NAND Flash](https://www.semiconductor-digest.com/imec-demonstrates-high-voltage-finfet-technology-for-3d-nand-flash/?utm_source=rss&utm_medium=rss&utm_campaign=imec-demonstrates-high-voltage-finfet-technology-for-3d-nand-flash)
-**Published:** Fri, 18 Dec 2026 17:31:50 +0000
-
-<p>World-first demonstration of FinFET devices achieving >30V off-state breakdown voltage; backend compatible, vertically stacked IGZO devices emerge as a promising future alternative.</p>
-<p>The post <a href="https://www.semiconductor-digest.com/imec-demonstrates-high-voltage-finfet-technology-for-3d-nand-flash/">Imec Demonstrates High-Voltage FinFET Technology for 3D NAND Flash</a> appeared first on <a href="https://www.semiconductor-digest.com">Semiconductor Digest</a>.</p>
 
 ---
 
