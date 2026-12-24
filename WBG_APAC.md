@@ -1,8 +1,32 @@
-# 🌏 Wide Bandgap Semiconductor Updates - APAC Region (Page 1/12)
+# 🌏 Wide Bandgap Semiconductor Updates - APAC Region (Page 1/13)
 
-_Last updated: 2026-12-24 00:44 UTC_
+_Last updated: 2026-12-24 14:07 UTC_
 
 [Next Page ⏩](WBG_APAC_page_2.md)
+
+---
+
+## [FuYi PowerTech Expands SiC Portfolio as AI Infrastructure Drives Demand for Higher-Voltage Devices](https://www.eetasia.com/fuyi-powertech-expands-sic-portfolio-as-ai-infrastructure-drives-demand-for-higher-voltage-devices/)
+**Published:** Thu, 24 Dec 2026 04:10:21 +0000
+
+<p>FuYi PowerTech targets server power supplies, energy storage and industrial systems with new device designs and manufacturing partnerships.</p>
+<p>The post <a href="https://www.eetasia.com/fuyi-powertech-expands-sic-portfolio-as-ai-infrastructure-drives-demand-for-higher-voltage-devices/">FuYi PowerTech Expands SiC Portfolio as AI Infrastructure Drives Demand for Higher-Voltage Devices</a> appeared first on <a href="https://www.eetasia.com">EE Times Asia</a>.</p>
+
+---
+
+## [Breaking the 2Mbps Ceiling: Bluetooth HDT & Telink TL753X Unlock Four Major Scenarios](https://www.eetasia.com/breaking-the-2mbps-ceiling-bluetooth-hdt-telink-tl753x-unlock-four-major-scenarios/)
+**Published:** Thu, 24 Dec 2026 02:57:51 +0000
+
+<p>Ever since Bluetooth 5.0 introduced the LE 2M PHY, the physical layer rate of Bluetooth Low Energy (Bluetooth LE) has remained capped at 2Mbps. After accounting for fixed overhead such as inter-frame space, packet headers, and acknowledgments, actual application throughput has hovered around 1.4Mbps. Facing demands for lossless spatial audio, color-screen wearables, edge AI vision, [&#8230;]</p>
+<p>The post <a href="https://www.eetasia.com/breaking-the-2mbps-ceiling-bluetooth-hdt-telink-tl753x-unlock-four-major-scenarios/">Breaking the 2Mbps Ceiling: Bluetooth HDT &amp; Telink TL753X Unlock Four Major Scenarios</a> appeared first on <a href="https://www.eetasia.com">EE Times Asia</a>.</p>
+
+---
+
+## [Qnity to Invest $38 Million in Taiwan Semiconductor Manufacturing Campus](https://www.eetasia.com/qnity-to-invest-38-million-in-taiwan-semiconductor-manufacturing-campus/)
+**Published:** Thu, 24 Dec 2026 02:06:48 +0000
+
+<p>The Hsinchu expansion will add manufacturing capacity, cleanrooms and R&#38;D facilities for advanced chips and packaging materials.</p>
+<p>The post <a href="https://www.eetasia.com/qnity-to-invest-38-million-in-taiwan-semiconductor-manufacturing-campus/">Qnity to Invest $38 Million in Taiwan Semiconductor Manufacturing Campus</a> appeared first on <a href="https://www.eetasia.com">EE Times Asia</a>.</p>
 
 ---
 
@@ -60,30 +84,6 @@ _Last updated: 2026-12-24 00:44 UTC_
 
 <p>Toray Industries, Inc., announced today that it has reached an agreement with Advanced Echem Materials Company Ltd. (AEMC) to establish TORAY AEMC Co., Ltd.</p>
 <p>The post <a href="https://www.semiconductor-digest.com/toray-and-aemc-establish-semiconductor-materials-joint-venture/">Toray and AEMC Establish Semiconductor Materials Joint Venture</a> appeared first on <a href="https://www.semiconductor-digest.com">Semiconductor Digest</a>.</p>
-
----
-
-## [Amkor Opens Advanced Semiconductor Test Facility in South Korea](https://www.semiconductor-digest.com/amkor-opens-advanced-semiconductor-test-facility-in-south-korea/?utm_source=rss&utm_medium=rss&utm_campaign=amkor-opens-advanced-semiconductor-test-facility-in-south-korea)
-**Published:** Tue, 22 Dec 2026 18:23:09 +0000
-
-<p>Amkor Technology celebrated the grand opening of its new advanced semiconductor test facility at its K5 campus in Songdo, Incheon, South Korea, on December 18, 2026.</p>
-<p>The post <a href="https://www.semiconductor-digest.com/amkor-opens-advanced-semiconductor-test-facility-in-south-korea/">Amkor Opens Advanced Semiconductor Test Facility in South Korea</a> appeared first on <a href="https://www.semiconductor-digest.com">Semiconductor Digest</a>.</p>
-
----
-
-## [ZEISS Partners with Ignite Next to Support Semiconductor and Photonics Startups](https://www.semiconductor-digest.com/zeiss-partners-with-ignite-next-to-support-semiconductor-and-photonics-startups/?utm_source=rss&utm_medium=rss&utm_campaign=zeiss-partners-with-ignite-next-to-support-semiconductor-and-photonics-startups)
-**Published:** Mon, 21 Dec 2026 17:03:32 +0000
-
-<p>ZEISS Semiconductor Manufacturing Technology (SMT) signed a partnership agreement with Ignite Next, Startup Factory boOst’s European scale-up program for deep-tech innovation, in early November.</p>
-<p>The post <a href="https://www.semiconductor-digest.com/zeiss-partners-with-ignite-next-to-support-semiconductor-and-photonics-startups/">ZEISS Partners with Ignite Next to Support Semiconductor and Photonics Startups</a> appeared first on <a href="https://www.semiconductor-digest.com">Semiconductor Digest</a>.</p>
-
----
-
-## [MemStera Raises €2.5M to Build Photonic Memory Technology](https://www.semiconductor-digest.com/memstera-raises-e2-5m-to-build-photonic-memory-technology/?utm_source=rss&utm_medium=rss&utm_campaign=memstera-raises-e2-5m-to-build-photonic-memory-technology)
-**Published:** Mon, 21 Dec 2026 16:55:34 +0000
-
-<p>MemStera, the Dutch deep tech company that is building the world’s first native photonic memory for AI infrastructure to run entirely on light, has announced €2.5 million in pre-seed funding.</p>
-<p>The post <a href="https://www.semiconductor-digest.com/memstera-raises-e2-5m-to-build-photonic-memory-technology/">MemStera Raises €2.5M to Build Photonic Memory Technology</a> appeared first on <a href="https://www.semiconductor-digest.com">Semiconductor Digest</a>.</p>
 
 ---
 
