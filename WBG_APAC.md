@@ -1,6 +1,6 @@
 # 🌏 Wide Bandgap Semiconductor Updates - APAC Region (Page 1/12)
 
-_Last updated: 2026-12-23 12:58 UTC_
+_Last updated: 2026-12-24 00:44 UTC_
 
 [Next Page ⏩](WBG_APAC_page_2.md)
 
@@ -11,6 +11,31 @@ _Last updated: 2026-12-23 12:58 UTC_
 
 <p>Partnership will combine CUMI's materials expertise with Infineon's crystal growth and wafer processing technologies to develop local supply.</p>
 <p>The post <a href="https://www.eetasia.com/cumi-and-infineon-plan-sic-wafer-facility-in-india/">CUMI and Infineon Plan SiC Wafer Facility in India</a> appeared first on <a href="https://www.eetasia.com">EE Times Asia</a>.</p>
+
+---
+
+## [Qnity Enters Agreement to Acquire Taiwan Campus to Meet Accelerating AI Demand for Advanced Chips and Advanced Packaging](https://www.semiconductor-digest.com/qnity-enters-agreement-to-acquire-taiwan-campus-to-meet-accelerating-ai-demand-for-advanced-chips-and-advanced-packaging/?utm_source=rss&utm_medium=rss&utm_campaign=qnity-enters-agreement-to-acquire-taiwan-campus-to-meet-accelerating-ai-demand-for-advanced-chips-and-advanced-packaging)
+**Published:** Wed, 23 Dec 2026 21:57:09 +0000
+
+<p>Adding capacity and expanding R&#038;D to accelerate co-development and qualification of next-generation materials.</p>
+<p>The post <a href="https://www.semiconductor-digest.com/qnity-enters-agreement-to-acquire-taiwan-campus-to-meet-accelerating-ai-demand-for-advanced-chips-and-advanced-packaging/">Qnity Enters Agreement to Acquire Taiwan Campus to Meet Accelerating AI Demand for Advanced Chips and Advanced Packaging</a> appeared first on <a href="https://www.semiconductor-digest.com">Semiconductor Digest</a>.</p>
+
+---
+
+## [A “Second Skin” That Changes Color on Command: Ultrathin Display Stretches, Bends and Breathes](https://www.semiconductor-digest.com/a-second-skin-that-changes-color-on-command-ultrathin-display-stretches-bends-and-breathes/?utm_source=rss&utm_medium=rss&utm_campaign=a-second-skin-that-changes-color-on-command-ultrathin-display-stretches-bends-and-breathes)
+**Published:** Wed, 23 Dec 2026 21:53:45 +0000
+
+<p>In a study published in npj Flexible Electronics, a team from the Institute of Industrial Science, The University of Tokyo, describes what it calls an “electrochromic second skin” (ESS). Less than a tenth the thickness of a human hair (< 6 µm), the display conforms to fine wrinkles, stretches with body movement, and lets the skin breathe.
+</p>
+<p>The post <a href="https://www.semiconductor-digest.com/a-second-skin-that-changes-color-on-command-ultrathin-display-stretches-bends-and-breathes/">A &#8220;Second Skin&#8221; That Changes Color on Command: Ultrathin Display Stretches, Bends and Breathes</a> appeared first on <a href="https://www.semiconductor-digest.com">Semiconductor Digest</a>.</p>
+
+---
+
+## [Sivers Semiconductors Announces $5.8M Initial InP Laser Purchase Order from WT Microelectronics](https://www.semiconductor-digest.com/sivers-semiconductors-announces-5-8m-initial-inp-laser-purchase-order-from-wt-microelectronics/?utm_source=rss&utm_medium=rss&utm_campaign=sivers-semiconductors-announces-5-8m-initial-inp-laser-purchase-order-from-wt-microelectronics)
+**Published:** Wed, 23 Dec 2026 21:47:07 +0000
+
+<p>Sivers' 100 mW lasers are available in both bare die and chip-on-submount (CoS) formats, providing flexibility to support different customer integration requirements.</p>
+<p>The post <a href="https://www.semiconductor-digest.com/sivers-semiconductors-announces-5-8m-initial-inp-laser-purchase-order-from-wt-microelectronics/">Sivers Semiconductors Announces $5.8M Initial InP Laser Purchase Order from WT Microelectronics</a> appeared first on <a href="https://www.semiconductor-digest.com">Semiconductor Digest</a>.</p>
 
 ---
 
@@ -59,30 +84,6 @@ _Last updated: 2026-12-23 12:58 UTC_
 
 <p>MemStera, the Dutch deep tech company that is building the world’s first native photonic memory for AI infrastructure to run entirely on light, has announced €2.5 million in pre-seed funding.</p>
 <p>The post <a href="https://www.semiconductor-digest.com/memstera-raises-e2-5m-to-build-photonic-memory-technology/">MemStera Raises €2.5M to Build Photonic Memory Technology</a> appeared first on <a href="https://www.semiconductor-digest.com">Semiconductor Digest</a>.</p>
-
----
-
-## [Thermo Fisher Scientific More than Doubles the Size of its Americas NanoPort](https://www.semiconductor-digest.com/thermo-fisher-scientific-more-than-doubles-the-size-of-its-americas-nanoport/?utm_source=rss&utm_medium=rss&utm_campaign=thermo-fisher-scientific-more-than-doubles-the-size-of-its-americas-nanoport)
-**Published:** Mon, 21 Dec 2026 16:49:37 +0000
-
-<p>Enhanced Oregon facility helps customers across materials science, life sciences and semiconductor sectors solve complex scientific and industry challenges.</p>
-<p>The post <a href="https://www.semiconductor-digest.com/thermo-fisher-scientific-more-than-doubles-the-size-of-its-americas-nanoport/">Thermo Fisher Scientific More than Doubles the Size of its Americas NanoPort</a> appeared first on <a href="https://www.semiconductor-digest.com">Semiconductor Digest</a>.</p>
-
----
-
-## [Infineon and Resonac Expand Partnership for 200mm SiC Manufacturing](https://www.semiconductor-digest.com/infineon-and-resonac-expand-partnership-for-200mm-sic-manufacturing/?utm_source=rss&utm_medium=rss&utm_campaign=infineon-and-resonac-expand-partnership-for-200mm-sic-manufacturing)
-**Published:** Mon, 21 Dec 2026 16:33:28 +0000
-
-<p>Infineon Technologies AG and Resonac Corporation have signed a new multi-year supply agreement for 200-millimeter silicon carbide (SiC) epitaxial materials, further strengthening the companies’ long-term partnership.</p>
-<p>The post <a href="https://www.semiconductor-digest.com/infineon-and-resonac-expand-partnership-for-200mm-sic-manufacturing/">Infineon and Resonac Expand Partnership for 200mm SiC Manufacturing</a> appeared first on <a href="https://www.semiconductor-digest.com">Semiconductor Digest</a>.</p>
-
----
-
-## [CEA-Leti Demonstrates Hybrid Bonding of GaN RF Transistors on 300mm Wafers](https://www.semiconductor-digest.com/cea-leti-demonstrates-hybrid-bonding-of-gan-rf-transistors-on-300-mm-wafers/?utm_source=rss&utm_medium=rss&utm_campaign=cea-leti-demonstrates-hybrid-bonding-of-gan-rf-transistors-on-300-mm-wafers)
-**Published:** Fri, 18 Dec 2026 17:38:29 +0000
-
-<p>CEA-Leti has demonstrated the first known CMOS-compatible hybrid bonding of active gallium-nitride (GaN) radio-frequency (RF) transistors onto a 300mm silicon wafer.</p>
-<p>The post <a href="https://www.semiconductor-digest.com/cea-leti-demonstrates-hybrid-bonding-of-gan-rf-transistors-on-300-mm-wafers/">CEA-Leti Demonstrates Hybrid Bonding of GaN RF Transistors on 300mm Wafers</a> appeared first on <a href="https://www.semiconductor-digest.com">Semiconductor Digest</a>.</p>
 
 ---
 
