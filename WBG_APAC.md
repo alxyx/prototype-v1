@@ -1,6 +1,6 @@
 # 🌏 Wide Bandgap Semiconductor Updates - APAC Region (Page 1/13)
 
-_Last updated: 2026-12-27 21:13 UTC_
+_Last updated: 2026-12-28 08:33 UTC_
 
 [Next Page ⏩](WBG_APAC_page_2.md)
 
@@ -27,14 +27,6 @@ _Last updated: 2026-12-27 21:13 UTC_
 
 <p>The Hsinchu expansion will add manufacturing capacity, cleanrooms and R&#38;D facilities for advanced chips and packaging materials.</p>
 <p>The post <a href="https://www.eetasia.com/qnity-to-invest-38-million-in-taiwan-semiconductor-manufacturing-campus/">Qnity to Invest $38 Million in Taiwan Semiconductor Manufacturing Campus</a> appeared first on <a href="https://www.eetasia.com">EE Times Asia</a>.</p>
-
----
-
-## [CUMI and Infineon Plan SiC Wafer Facility in India](https://www.eetasia.com/cumi-and-infineon-plan-sic-wafer-facility-in-india/)
-**Published:** Wed, 23 Dec 2026 02:01:26 +0000
-
-<p>Partnership will combine CUMI's materials expertise with Infineon's crystal growth and wafer processing technologies to develop local supply.</p>
-<p>The post <a href="https://www.eetasia.com/cumi-and-infineon-plan-sic-wafer-facility-in-india/">CUMI and Infineon Plan SiC Wafer Facility in India</a> appeared first on <a href="https://www.eetasia.com">EE Times Asia</a>.</p>
 
 ---
 
@@ -84,6 +76,14 @@ _Last updated: 2026-12-27 21:13 UTC_
 
 <p>Toray Industries, Inc., announced today that it has reached an agreement with Advanced Echem Materials Company Ltd. (AEMC) to establish TORAY AEMC Co., Ltd.</p>
 <p>The post <a href="https://www.semiconductor-digest.com/toray-and-aemc-establish-semiconductor-materials-joint-venture/">Toray and AEMC Establish Semiconductor Materials Joint Venture</a> appeared first on <a href="https://www.semiconductor-digest.com">Semiconductor Digest</a>.</p>
+
+---
+
+## [Amkor Opens Advanced Semiconductor Test Facility in South Korea](https://www.semiconductor-digest.com/amkor-opens-advanced-semiconductor-test-facility-in-south-korea/?utm_source=rss&utm_medium=rss&utm_campaign=amkor-opens-advanced-semiconductor-test-facility-in-south-korea)
+**Published:** Tue, 22 Dec 2026 18:23:09 +0000
+
+<p>Amkor Technology celebrated the grand opening of its new advanced semiconductor test facility at its K5 campus in Songdo, Incheon, South Korea, on December 18, 2026.</p>
+<p>The post <a href="https://www.semiconductor-digest.com/amkor-opens-advanced-semiconductor-test-facility-in-south-korea/">Amkor Opens Advanced Semiconductor Test Facility in South Korea</a> appeared first on <a href="https://www.semiconductor-digest.com">Semiconductor Digest</a>.</p>
 
 ---
 
