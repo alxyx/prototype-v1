@@ -1,8 +1,16 @@
 # 🌏 Wide Bandgap Semiconductor Updates - APAC Region (Page 1/13)
 
-_Last updated: 2026-12-28 20:58 UTC_
+_Last updated: 2026-12-29 02:58 UTC_
 
 [Next Page ⏩](WBG_APAC_page_2.md)
+
+---
+
+## [IDC Forecasts Global Chip Revenue to Hit Record $2.9T in 2027](https://www.eetasia.com/idc-forecasts-global-chip-revenue-to-hit-record-2-9t-in-2027/)
+**Published:** Mon, 28 Dec 2026 23:05:49 +0000
+
+<p>IDC forecasts that global semiconductor revenue will grow a strong 65% in 2027, heading straight for a record $2.9 trillion.</p>
+<p>The post <a href="https://www.eetasia.com/idc-forecasts-global-chip-revenue-to-hit-record-2-9t-in-2027/">IDC Forecasts Global Chip Revenue to Hit Record $2.9T in 2027</a> appeared first on <a href="https://www.eetasia.com">EE Times Asia</a>.</p>
 
 ---
 
@@ -11,22 +19,6 @@ _Last updated: 2026-12-28 20:58 UTC_
 
 <p>FuYi PowerTech targets server power supplies, energy storage and industrial systems with new device designs and manufacturing partnerships.</p>
 <p>The post <a href="https://www.eetasia.com/fuyi-powertech-expands-sic-portfolio-as-ai-infrastructure-drives-demand-for-higher-voltage-devices/">FuYi PowerTech Expands SiC Portfolio as AI Infrastructure Drives Demand for Higher-Voltage Devices</a> appeared first on <a href="https://www.eetasia.com">EE Times Asia</a>.</p>
-
----
-
-## [Breaking the 2Mbps Ceiling: Bluetooth HDT & Telink TL753X Unlock Four Major Scenarios](https://www.eetasia.com/breaking-the-2mbps-ceiling-bluetooth-hdt-telink-tl753x-unlock-four-major-scenarios/)
-**Published:** Thu, 24 Dec 2026 02:57:51 +0000
-
-<p>Ever since Bluetooth 5.0 introduced the LE 2M PHY, the physical layer rate of Bluetooth Low Energy (Bluetooth LE) has remained capped at 2Mbps. After accounting for fixed overhead such as inter-frame space, packet headers, and acknowledgments, actual application throughput has hovered around 1.4Mbps. Facing demands for lossless spatial audio, color-screen wearables, edge AI vision, [&#8230;]</p>
-<p>The post <a href="https://www.eetasia.com/breaking-the-2mbps-ceiling-bluetooth-hdt-telink-tl753x-unlock-four-major-scenarios/">Breaking the 2Mbps Ceiling: Bluetooth HDT &amp; Telink TL753X Unlock Four Major Scenarios</a> appeared first on <a href="https://www.eetasia.com">EE Times Asia</a>.</p>
-
----
-
-## [Qnity to Invest $38 Million in Taiwan Semiconductor Manufacturing Campus](https://www.eetasia.com/qnity-to-invest-38-million-in-taiwan-semiconductor-manufacturing-campus/)
-**Published:** Thu, 24 Dec 2026 02:06:48 +0000
-
-<p>The Hsinchu expansion will add manufacturing capacity, cleanrooms and R&#38;D facilities for advanced chips and packaging materials.</p>
-<p>The post <a href="https://www.eetasia.com/qnity-to-invest-38-million-in-taiwan-semiconductor-manufacturing-campus/">Qnity to Invest $38 Million in Taiwan Semiconductor Manufacturing Campus</a> appeared first on <a href="https://www.eetasia.com">EE Times Asia</a>.</p>
 
 ---
 
@@ -84,6 +76,14 @@ _Last updated: 2026-12-28 20:58 UTC_
 
 <p>Amkor Technology celebrated the grand opening of its new advanced semiconductor test facility at its K5 campus in Songdo, Incheon, South Korea, on December 18, 2026.</p>
 <p>The post <a href="https://www.semiconductor-digest.com/amkor-opens-advanced-semiconductor-test-facility-in-south-korea/">Amkor Opens Advanced Semiconductor Test Facility in South Korea</a> appeared first on <a href="https://www.semiconductor-digest.com">Semiconductor Digest</a>.</p>
+
+---
+
+## [ZEISS Partners with Ignite Next to Support Semiconductor and Photonics Startups](https://www.semiconductor-digest.com/zeiss-partners-with-ignite-next-to-support-semiconductor-and-photonics-startups/?utm_source=rss&utm_medium=rss&utm_campaign=zeiss-partners-with-ignite-next-to-support-semiconductor-and-photonics-startups)
+**Published:** Mon, 21 Dec 2026 17:03:32 +0000
+
+<p>ZEISS Semiconductor Manufacturing Technology (SMT) signed a partnership agreement with Ignite Next, Startup Factory boOst’s European scale-up program for deep-tech innovation, in early November.</p>
+<p>The post <a href="https://www.semiconductor-digest.com/zeiss-partners-with-ignite-next-to-support-semiconductor-and-photonics-startups/">ZEISS Partners with Ignite Next to Support Semiconductor and Photonics Startups</a> appeared first on <a href="https://www.semiconductor-digest.com">Semiconductor Digest</a>.</p>
 
 ---
 
