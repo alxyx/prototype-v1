@@ -1,6 +1,6 @@
 # 🌏 Wide Bandgap Semiconductor Updates - APAC Region (Page 1/13)
 
-_Last updated: 2026-12-29 02:58 UTC_
+_Last updated: 2026-12-29 12:19 UTC_
 
 [Next Page ⏩](WBG_APAC_page_2.md)
 
@@ -11,14 +11,6 @@ _Last updated: 2026-12-29 02:58 UTC_
 
 <p>IDC forecasts that global semiconductor revenue will grow a strong 65% in 2027, heading straight for a record $2.9 trillion.</p>
 <p>The post <a href="https://www.eetasia.com/idc-forecasts-global-chip-revenue-to-hit-record-2-9t-in-2027/">IDC Forecasts Global Chip Revenue to Hit Record $2.9T in 2027</a> appeared first on <a href="https://www.eetasia.com">EE Times Asia</a>.</p>
-
----
-
-## [FuYi PowerTech Expands SiC Portfolio as AI Infrastructure Drives Demand for Higher-Voltage Devices](https://www.eetasia.com/fuyi-powertech-expands-sic-portfolio-as-ai-infrastructure-drives-demand-for-higher-voltage-devices/)
-**Published:** Thu, 24 Dec 2026 04:10:21 +0000
-
-<p>FuYi PowerTech targets server power supplies, energy storage and industrial systems with new device designs and manufacturing partnerships.</p>
-<p>The post <a href="https://www.eetasia.com/fuyi-powertech-expands-sic-portfolio-as-ai-infrastructure-drives-demand-for-higher-voltage-devices/">FuYi PowerTech Expands SiC Portfolio as AI Infrastructure Drives Demand for Higher-Voltage Devices</a> appeared first on <a href="https://www.eetasia.com">EE Times Asia</a>.</p>
 
 ---
 
@@ -84,6 +76,14 @@ _Last updated: 2026-12-29 02:58 UTC_
 
 <p>ZEISS Semiconductor Manufacturing Technology (SMT) signed a partnership agreement with Ignite Next, Startup Factory boOst’s European scale-up program for deep-tech innovation, in early November.</p>
 <p>The post <a href="https://www.semiconductor-digest.com/zeiss-partners-with-ignite-next-to-support-semiconductor-and-photonics-startups/">ZEISS Partners with Ignite Next to Support Semiconductor and Photonics Startups</a> appeared first on <a href="https://www.semiconductor-digest.com">Semiconductor Digest</a>.</p>
+
+---
+
+## [MemStera Raises €2.5M to Build Photonic Memory Technology](https://www.semiconductor-digest.com/memstera-raises-e2-5m-to-build-photonic-memory-technology/?utm_source=rss&utm_medium=rss&utm_campaign=memstera-raises-e2-5m-to-build-photonic-memory-technology)
+**Published:** Mon, 21 Dec 2026 16:55:34 +0000
+
+<p>MemStera, the Dutch deep tech company that is building the world’s first native photonic memory for AI infrastructure to run entirely on light, has announced €2.5 million in pre-seed funding.</p>
+<p>The post <a href="https://www.semiconductor-digest.com/memstera-raises-e2-5m-to-build-photonic-memory-technology/">MemStera Raises €2.5M to Build Photonic Memory Technology</a> appeared first on <a href="https://www.semiconductor-digest.com">Semiconductor Digest</a>.</p>
 
 ---
 
